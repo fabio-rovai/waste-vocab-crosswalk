@@ -1,0 +1,85 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix w:    <https://vocab.tesseract.academy/waste/> .
+
+# Release gate for the vocabularies. Every scheme must be attributable, every concept
+# must be labelled exactly once in English and placed in a scheme, and the hierarchy
+# must not contradict itself.
+
+w:ConceptSchemeShape
+    a sh:NodeShape ;
+    sh:targetClass skos:ConceptScheme ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "A concept scheme needs exactly one prefLabel." ] ;
+    sh:property [
+        sh:path dct:source ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:message "Every scheme must cite the URL it was transcribed from." ] ;
+    sh:property [
+        sh:path dct:publisher ;
+        sh:minCount 1 ;
+        sh:message "Every scheme must name its publisher." ] ;
+    sh:property [
+        sh:path dct:license ;
+        sh:minCount 1 ;
+        sh:message "Every scheme must state the licence of its source." ] .
+
+w:ConceptShape
+    a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "A concept needs exactly one English prefLabel." ] ;
+    sh:property [
+        sh:path skos:inScheme ;
+        sh:minCount 1 ;
+        sh:class skos:ConceptScheme ;
+        sh:message "Every concept must sit in a declared scheme." ] ;
+    sh:property [
+        sh:path skos:broader ;
+        sh:class skos:Concept ;
+        sh:message "skos:broader must point at a concept." ] ;
+    sh:property [
+        sh:path skos:scopeNote ;
+        sh:maxCount 4 ] .
+
+# A concept cannot be both a top concept and subordinate to another concept.
+w:TopConceptDisjointShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf skos:topConceptOf ;
+    sh:property [
+        sh:path skos:broader ;
+        sh:maxCount 0 ;
+        sh:message "A top concept cannot also have a broader concept." ] .
+
+# Perception classes must carry the annotation count that weights the metrics, and it
+# must be a non-negative integer.
+w:TacoClassShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf w:tacoCategoryId ;
+    sh:property [
+        sh:path w:annotationCount ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:integer ;
+        sh:minInclusive 0 ;
+        sh:message "Every TACO class needs exactly one non-negative annotation count." ] ;
+    sh:property [
+        sh:path w:tacoCategoryId ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:integer ] .
+
+# RAM 2027 groups must declare which outcomes the guidance permits them.
+w:RamOutcomeShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf w:permittedOutcome ;
+    sh:property [
+        sh:path w:permittedOutcome ;
+        sh:minCount 2 ; sh:maxCount 3 ;
+        sh:in ( "Green" "Amber" "Red" ) ;
+        sh:message "Permitted RAM outcomes are Green, Amber and Red, and every group permits at least two." ] .

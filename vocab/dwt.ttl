@@ -1,0 +1,90 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix w: <https://vocab.tesseract.academy/waste/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://vocab.tesseract.academy/waste/dwt/disposal-recovery-code> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "Disposal/recovery code"@en ;
+    skos:scopeNote "At least one D or R code per EWC code. Describes treatment, not material."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/dwt/ewc-code> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "EWC code"@en ;
+    skos:scopeNote "A 6-digit code that classifies and describes the waste. Multiple codes allowed per load. This is the only controlled composition vocabulary in the schema."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/dwt/hazardous> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "Is the waste hazardous?"@en ;
+    skos:scopeNote "Hazard flag, not material identity."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/dwt/physical-form> a skos:Concept ;
+    skos:example "Gas"@en,
+        "Liquid"@en,
+        "Mixed"@en,
+        "Powder"@en,
+        "Sludge"@en,
+        "Solid"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "Physical form"@en ;
+    skos:scopeNote "One of six values. Orthogonal to material identity."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/dwt/pops-present> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "Does waste contain POPs?"@en ;
+    skos:scopeNote "Hazard flag, not material identity."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/dwt/waste-description> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "Waste description"@en ;
+    skos:scopeNote "Free text: physical characteristics, composition and whether potentially hazardous. Not a controlled vocabulary."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/dwt/weight-amount> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "Weight - amount"@en ;
+    skos:scopeNote "Quantity, not composition."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/dwt/weight-estimated> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "Is the waste weight estimated?"@en ;
+    skos:scopeNote "Quality flag."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/dwt/weight-unit> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    skos:prefLabel "Weight - unit of measurement"@en ;
+    skos:scopeNote "Kilograms, grams or tonnes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/dwt> ;
+    w:mandatory true .
+
+<https://vocab.tesseract.academy/waste/scheme/dwt> a skos:ConceptScheme ;
+    dct:license "Open Government Licence v3.0" ;
+    dct:publisher "Department for Environment, Food and Rural Affairs"@en ;
+    dct:source <https://defra.github.io/waste-tracking-service/production/receipt-data-definitions/> ;
+    dct:title "Digital waste tracking: receipt data definitions"@en ;
+    skos:hasTopConcept <https://vocab.tesseract.academy/waste/dwt/disposal-recovery-code>,
+        <https://vocab.tesseract.academy/waste/dwt/ewc-code>,
+        <https://vocab.tesseract.academy/waste/dwt/hazardous>,
+        <https://vocab.tesseract.academy/waste/dwt/physical-form>,
+        <https://vocab.tesseract.academy/waste/dwt/pops-present>,
+        <https://vocab.tesseract.academy/waste/dwt/waste-description>,
+        <https://vocab.tesseract.academy/waste/dwt/weight-amount>,
+        <https://vocab.tesseract.academy/waste/dwt/weight-estimated>,
+        <https://vocab.tesseract.academy/waste/dwt/weight-unit> ;
+    skos:prefLabel "Digital waste tracking receipt: composition-bearing fields"@en .
+

@@ -1,0 +1,80 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://vocab.tesseract.academy/waste/epr/aluminium> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "Aluminium"@en ;
+    skos:scopeNote "Packaging and waste category reported under pEPR in all reporting years."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/epr> .
+
+<https://vocab.tesseract.academy/waste/epr/fibre-based-composite> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "Fibre-based composite"@en ;
+    skos:scopeNote "Packaging and waste category reported under pEPR in all reporting years."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/epr> .
+
+<https://vocab.tesseract.academy/waste/epr/glass> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "Glass"@en ;
+    skos:scopeNote "Packaging and waste category reported under pEPR in all reporting years."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/epr> .
+
+<https://vocab.tesseract.academy/waste/epr/other> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "Other"@en ;
+    skos:scopeNote "Packaging and waste category reported under pEPR in all reporting years."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/epr> .
+
+<https://vocab.tesseract.academy/waste/epr/paper-and-card> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "Paper and card"@en ;
+    skos:scopeNote "Packaging and waste category reported under pEPR in all reporting years."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/epr> .
+
+<https://vocab.tesseract.academy/waste/epr/plastic-flexible> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/epr/plastic> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "plastic - flexible"@en ;
+    skos:scopeNote "Large producers and compliance schemes only, reporting years 2 to 4. The source gives no formal definition of flexible."@en .
+
+<https://vocab.tesseract.academy/waste/epr/plastic-rigid> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/epr/plastic> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "plastic - rigid"@en ;
+    skos:scopeNote "Large producers and compliance schemes only, reporting years 2 to 4. The source gives no formal definition of rigid."@en .
+
+<https://vocab.tesseract.academy/waste/epr/steel> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "Steel"@en ;
+    skos:scopeNote "Packaging and waste category reported under pEPR in all reporting years."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/epr> .
+
+<https://vocab.tesseract.academy/waste/epr/wood> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:prefLabel "Wood"@en ;
+    skos:scopeNote "Packaging and waste category reported under pEPR in all reporting years."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/epr> .
+
+<https://vocab.tesseract.academy/waste/epr/plastic> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/epr> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/epr/plastic-flexible>,
+        <https://vocab.tesseract.academy/waste/epr/plastic-rigid> ;
+    skos:prefLabel "Plastic"@en ;
+    skos:scopeNote "Packaging and waste category reported under pEPR in all reporting years."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/epr> .
+
+<https://vocab.tesseract.academy/waste/scheme/epr> a skos:ConceptScheme ;
+    dct:license "Open Government Licence v3.0" ;
+    dct:publisher "PackUK / Department for Environment, Food and Rural Affairs"@en ;
+    dct:source <https://www.gov.uk/government/publications/packuk-specifying-material-subcategories-under-regulation-7-11/packuk-specifying-material-subcategories-under-regulation-7-11> ;
+    dct:title "PackUK: specifying material subcategories under regulation 7(11)"@en ;
+    skos:hasTopConcept <https://vocab.tesseract.academy/waste/epr/aluminium>,
+        <https://vocab.tesseract.academy/waste/epr/fibre-based-composite>,
+        <https://vocab.tesseract.academy/waste/epr/glass>,
+        <https://vocab.tesseract.academy/waste/epr/other>,
+        <https://vocab.tesseract.academy/waste/epr/paper-and-card>,
+        <https://vocab.tesseract.academy/waste/epr/plastic>,
+        <https://vocab.tesseract.academy/waste/epr/steel>,
+        <https://vocab.tesseract.academy/waste/epr/wood> ;
+    skos:prefLabel "pEPR packaging and waste categories"@en .
+

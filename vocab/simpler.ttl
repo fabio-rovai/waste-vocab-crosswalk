@@ -1,0 +1,85 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://vocab.tesseract.academy/waste/simpler/food-waste> a skos:Concept ;
+    skos:example "apple cores"@en,
+        "banana skins"@en,
+        "coffee grounds"@en,
+        "food leftovers"@en,
+        "onion skins"@en,
+        "tea bags"@en,
+        "waste from food preparation"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/simpler> ;
+    skos:prefLabel "Food waste"@en ;
+    skos:scopeNote "Stream that must be collected separately."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/simpler> .
+
+<https://vocab.tesseract.academy/waste/simpler/glass> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/simpler/dry-recyclable> ;
+    skos:example "drinks bottles"@en,
+        "rinsed empty food jars"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/simpler> ;
+    skos:prefLabel "Glass"@en ;
+    skos:scopeNote "Material named within the dry recyclable stream."@en .
+
+<https://vocab.tesseract.academy/waste/simpler/metal> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/simpler/dry-recyclable> ;
+    skos:example "aluminium foil"@en,
+        "aluminium food trays"@en,
+        "aluminium tubes"@en,
+        "drinks cans"@en,
+        "empty aerosols"@en,
+        "rinsed empty food tins"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/simpler> ;
+    skos:prefLabel "Metal"@en ;
+    skos:scopeNote "Material named within the dry recyclable stream."@en .
+
+<https://vocab.tesseract.academy/waste/simpler/paper-and-card> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/simpler/dry-recyclable> ;
+    skos:example "boxes"@en,
+        "cardboard food packaging"@en,
+        "envelopes"@en,
+        "newspapers"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/simpler> ;
+    skos:prefLabel "Paper and card"@en ;
+    skos:scopeNote "Material named within the dry recyclable stream."@en .
+
+<https://vocab.tesseract.academy/waste/simpler/plastic> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/simpler/dry-recyclable> ;
+    skos:example "bottles"@en,
+        "cartons"@en,
+        "pots"@en,
+        "rinsed empty food containers"@en,
+        "trays"@en,
+        "tubes"@en,
+        "tubs"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/simpler> ;
+    skos:prefLabel "Plastic"@en ;
+    skos:scopeNote "Material named within the dry recyclable stream."@en .
+
+<https://vocab.tesseract.academy/waste/simpler/residual> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/simpler> ;
+    skos:prefLabel "Non-recyclable waste (residual)"@en ;
+    skos:scopeNote "Stream that must be collected separately."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/simpler> .
+
+<https://vocab.tesseract.academy/waste/simpler/dry-recyclable> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/simpler> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/simpler/glass>,
+        <https://vocab.tesseract.academy/waste/simpler/metal>,
+        <https://vocab.tesseract.academy/waste/simpler/paper-and-card>,
+        <https://vocab.tesseract.academy/waste/simpler/plastic> ;
+    skos:prefLabel "Dry recyclable materials"@en ;
+    skos:scopeNote "Stream that must be collected separately."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/simpler> .
+
+<https://vocab.tesseract.academy/waste/scheme/simpler> a skos:ConceptScheme ;
+    dct:license "Open Government Licence v3.0" ;
+    dct:publisher "Department for Environment, Food and Rural Affairs"@en ;
+    dct:source <https://www.gov.uk/guidance/simpler-recycling-workplace-recycling-in-england> ;
+    dct:title "Simpler Recycling: workplace recycling in England"@en ;
+    skos:hasTopConcept <https://vocab.tesseract.academy/waste/simpler/dry-recyclable>,
+        <https://vocab.tesseract.academy/waste/simpler/food-waste>,
+        <https://vocab.tesseract.academy/waste/simpler/residual> ;
+    skos:prefLabel "Simpler Recycling mandatory collection streams (England, workplaces)"@en .
+

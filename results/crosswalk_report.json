@@ -1,0 +1,284 @@
+{
+  "channels": {
+    "ewc": {
+      "target_concepts_available": 47,
+      "out_of_scope_classes": 0,
+      "underdetermined_classes": 3,
+      "mapping_rows": 63,
+      "lexically_supported_rows": 0,
+      "uniform_weighting": {
+        "h_source_bits": 5.9069,
+        "h_conditional_bits": 2.7281,
+        "mutual_information_bits": 3.1788,
+        "retained_fraction": 0.5381,
+        "distinct_reported_values": 13,
+        "max_fan_in": 18
+      },
+      "annotation_weighting": {
+        "h_source_bits": 4.6586,
+        "h_conditional_bits": 2.1144,
+        "mutual_information_bits": 2.5443,
+        "retained_fraction": 0.5461,
+        "distinct_reported_values": 13,
+        "max_fan_in": 18
+      }
+    },
+    "epr": {
+      "target_concepts_available": 10,
+      "out_of_scope_classes": 19,
+      "underdetermined_classes": 7,
+      "mapping_rows": 67,
+      "lexically_supported_rows": 0,
+      "uniform_weighting": {
+        "h_source_bits": 5.9069,
+        "h_conditional_bits": 2.8295,
+        "mutual_information_bits": 3.0774,
+        "retained_fraction": 0.521,
+        "distinct_reported_values": 12,
+        "max_fan_in": 19
+      },
+      "annotation_weighting": {
+        "h_source_bits": 4.6586,
+        "h_conditional_bits": 1.9929,
+        "mutual_information_bits": 2.6658,
+        "retained_fraction": 0.5722,
+        "distinct_reported_values": 12,
+        "max_fan_in": 19
+      }
+    },
+    "ram": {
+      "target_concepts_available": 10,
+      "out_of_scope_classes": 22,
+      "underdetermined_classes": 7,
+      "mapping_rows": 67,
+      "lexically_supported_rows": 36,
+      "uniform_weighting": {
+        "h_source_bits": 5.9069,
+        "h_conditional_bits": 2.9861,
+        "mutual_information_bits": 2.9208,
+        "retained_fraction": 0.4945,
+        "distinct_reported_values": 12,
+        "max_fan_in": 22
+      },
+      "annotation_weighting": {
+        "h_source_bits": 4.6586,
+        "h_conditional_bits": 2.2339,
+        "mutual_information_bits": 2.4248,
+        "retained_fraction": 0.5205,
+        "distinct_reported_values": 12,
+        "max_fan_in": 22
+      }
+    },
+    "simpler": {
+      "target_concepts_available": 7,
+      "out_of_scope_classes": 0,
+      "underdetermined_classes": 1,
+      "mapping_rows": 61,
+      "lexically_supported_rows": 5,
+      "uniform_weighting": {
+        "h_source_bits": 5.9069,
+        "h_conditional_bits": 3.64,
+        "mutual_information_bits": 2.2669,
+        "retained_fraction": 0.3838,
+        "distinct_reported_values": 7,
+        "max_fan_in": 23
+      },
+      "annotation_weighting": {
+        "h_source_bits": 4.6586,
+        "h_conditional_bits": 2.8192,
+        "mutual_information_bits": 1.8394,
+        "retained_fraction": 0.3948,
+        "distinct_reported_values": 7,
+        "max_fan_in": 23
+      }
+    }
+  },
+  "source_vocabulary": {
+    "name": "TACO",
+    "classes": 60,
+    "annotations": 4784,
+    "classes_with_zero_annotations": [
+      35
+    ]
+  },
+  "answerability": [
+    {
+      "question": "Q1 plastic bottles versus plastic trays and tubs",
+      "rationale": "Deposit return and PRF sorting both turn on this split.",
+      "group_a": [
+        "Clear plastic bottle",
+        "Other plastic bottle"
+      ],
+      "group_b": [
+        "Disposable food container",
+        "Spread tub"
+      ],
+      "channels": {
+        "ewc": "no: collapsed",
+        "epr": "no: collapsed",
+        "ram": "no: collapsed",
+        "simpler": "no: collapsed"
+      }
+    },
+    {
+      "question": "Q2 flexible film versus rigid plastic",
+      "rationale": "RAM 2027 gives flexibles a maximum outcome of Amber and rigids up to Green, so fee modulation depends on the split.",
+      "group_a": [
+        "Plastic film",
+        "Other plastic wrapper",
+        "Crisp packet",
+        "Single-use carrier bag"
+      ],
+      "group_b": [
+        "Clear plastic bottle",
+        "Disposable food container",
+        "Spread tub",
+        "Plastic lid"
+      ],
+      "channels": {
+        "ewc": "no: collapsed",
+        "epr": "yes",
+        "ram": "yes",
+        "simpler": "no: collapsed"
+      }
+    },
+    {
+      "question": "Q3 aluminium versus steel packaging",
+      "rationale": "pEPR sets separate base fees per metal.",
+      "group_a": [
+        "Aluminium foil",
+        "Pop tab"
+      ],
+      "group_b": [
+        "Food Can"
+      ],
+      "channels": {
+        "ewc": "no: collapsed",
+        "epr": "yes",
+        "ram": "yes",
+        "simpler": "no: collapsed"
+      }
+    },
+    {
+      "question": "Q4 fibre-based composite versus plain board",
+      "rationale": "Liquid cartons cannot achieve Green under RAM 2027; plain board can.",
+      "group_a": [
+        "Drink carton",
+        "Paper cup"
+      ],
+      "group_b": [
+        "Corrugated carton",
+        "Pizza box"
+      ],
+      "channels": {
+        "ewc": "yes",
+        "epr": "yes",
+        "ram": "yes",
+        "simpler": "yes"
+      }
+    },
+    {
+      "question": "Q5 drinks cans versus food cans",
+      "rationale": "Different reprocessing routes and different deposit return scope.",
+      "group_a": [
+        "Drink can"
+      ],
+      "group_b": [
+        "Food Can"
+      ],
+      "channels": {
+        "ewc": "no: collapsed",
+        "epr": "no: undetermined",
+        "ram": "no: undetermined",
+        "simpler": "no: collapsed"
+      }
+    },
+    {
+      "question": "Q6 expanded polystyrene versus other plastic",
+      "rationale": "EPS has no kerbside route in most UK systems.",
+      "group_a": [
+        "Foam cup",
+        "Foam food container",
+        "Styrofoam piece"
+      ],
+      "group_b": [
+        "Clear plastic bottle",
+        "Disposable food container"
+      ],
+      "channels": {
+        "ewc": "no: collapsed",
+        "epr": "partial: one group not recorded by this channel",
+        "ram": "partial: one group not recorded by this channel",
+        "simpler": "no: collapsed"
+      }
+    },
+    {
+      "question": "Q7 paper cups versus paper packaging",
+      "rationale": "Cups need a separate reprocessing route.",
+      "group_a": [
+        "Paper cup"
+      ],
+      "group_b": [
+        "Paper bag",
+        "Wrapping paper"
+      ],
+      "channels": {
+        "ewc": "yes",
+        "epr": "yes",
+        "ram": "yes",
+        "simpler": "yes"
+      }
+    },
+    {
+      "question": "Q8 packaging versus non-packaging in the same material",
+      "rationale": "pEPR liability attaches only to packaging.",
+      "group_a": [
+        "Clear plastic bottle",
+        "Disposable food container"
+      ],
+      "group_b": [
+        "Tupperware",
+        "Plastic straw"
+      ],
+      "channels": {
+        "ewc": "yes",
+        "epr": "partial: one group not recorded by this channel",
+        "ram": "partial: one group not recorded by this channel",
+        "simpler": "no: collapsed"
+      }
+    },
+    {
+      "question": "Q9 crisp packets versus other flexibles",
+      "rationale": "Metallised film is a distinct sortation problem.",
+      "group_a": [
+        "Crisp packet"
+      ],
+      "group_b": [
+        "Single-use carrier bag",
+        "Polypropylene bag"
+      ],
+      "channels": {
+        "ewc": "no: collapsed",
+        "epr": "no: collapsed",
+        "ram": "no: collapsed",
+        "simpler": "no: collapsed"
+      }
+    },
+    {
+      "question": "Q10 glass bottles versus glass jars",
+      "rationale": "Colour and format both affect remelt value.",
+      "group_a": [
+        "Glass bottle"
+      ],
+      "group_b": [
+        "Glass jar"
+      ],
+      "channels": {
+        "ewc": "no: collapsed",
+        "epr": "no: collapsed",
+        "ram": "no: collapsed",
+        "simpler": "no: collapsed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "shacl_conforms": true,
+  "triples": 1360,
+  "concepts": 171,
+  "closed_world": {
+    "per_channel": {
+      "ewc": {
+        "rows": 63,
+        "dangling_subjects": 0,
+        "dangling_objects": 0
+      },
+      "epr": {
+        "rows": 67,
+        "dangling_subjects": 0,
+        "dangling_objects": 0
+      },
+      "ram": {
+        "rows": 67,
+        "dangling_subjects": 0,
+        "dangling_objects": 0
+      },
+      "simpler": {
+        "rows": 61,
+        "dangling_subjects": 0,
+        "dangling_objects": 0
+      }
+    },
+    "dangling_subject_refs": 0,
+    "dangling_object_refs": 0,
+    "no_mapping_rows": 41,
+    "examples": []
+  },
+  "gate_passed": true
+}

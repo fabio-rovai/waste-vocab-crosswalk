@@ -1,0 +1,5 @@
+# Vendored upstream source data: fetched by the build, not redistributed here.
+data/raw/taco/
+__pycache__/
+*.pyc
+.venv/

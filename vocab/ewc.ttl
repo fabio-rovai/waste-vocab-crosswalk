@@ -1,0 +1,435 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ewco: <https://w3id.org/ewc-onto/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_01> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_01 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 01" ;
+    skos:prefLabel "paper and cardboard packaging"@en ;
+    skos:scopeNote "EWC code 15 01 01. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_02> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_02 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 02" ;
+    skos:prefLabel "plastic packaging"@en ;
+    skos:scopeNote "EWC code 15 01 02. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_03> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_03 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 03" ;
+    skos:prefLabel "wooden packaging"@en ;
+    skos:scopeNote "EWC code 15 01 03. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_04> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_04 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 04" ;
+    skos:prefLabel "metallic packaging"@en ;
+    skos:scopeNote "EWC code 15 01 04. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_05> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_05 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 05" ;
+    skos:prefLabel "composite packaging"@en ;
+    skos:scopeNote "EWC code 15 01 05. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_06> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_06 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 06" ;
+    skos:prefLabel "mixed packaging"@en ;
+    skos:scopeNote "EWC code 15 01 06. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_07> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_07 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 07" ;
+    skos:prefLabel "glass packaging"@en ;
+    skos:scopeNote "EWC code 15 01 07. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_09> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_09 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 09" ;
+    skos:prefLabel "textile packaging"@en ;
+    skos:scopeNote "EWC code 15 01 09. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_10> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_10 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 10" ;
+    skos:prefLabel "packaging containing residues of or contaminated by hazardous substances"@en ;
+    skos:scopeNote "EWC code 15 01 10. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/15_01_11> a skos:Concept ;
+    skos:exactMatch ewco:W15_01_11 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "15 01 11" ;
+    skos:prefLabel "metallic packaging containing a hazardous solid porous matrix (for example asbestos), including empty pressure containers"@en ;
+    skos:scopeNote "EWC code 15 01 11. Six-digit entry in chapter 15 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_01> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_01 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 01" ;
+    skos:prefLabel "paper and cardboard"@en ;
+    skos:scopeNote "EWC code 20 01 01. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_02> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_02 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 02" ;
+    skos:prefLabel "Glass"@en ;
+    skos:scopeNote "EWC code 20 01 02. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_08> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_08 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 08" ;
+    skos:prefLabel "biodegradable kitchen and canteen waste"@en ;
+    skos:scopeNote "EWC code 20 01 08. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_10> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_10 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 10" ;
+    skos:prefLabel "Clothes"@en ;
+    skos:scopeNote "EWC code 20 01 10. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_11> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_11 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 11" ;
+    skos:prefLabel "Textiles"@en ;
+    skos:scopeNote "EWC code 20 01 11. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_13> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_13 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 13" ;
+    skos:prefLabel "Solvents"@en ;
+    skos:scopeNote "EWC code 20 01 13. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_14> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_14 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 14" ;
+    skos:prefLabel "Acids"@en ;
+    skos:scopeNote "EWC code 20 01 14. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_15> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_15 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 15" ;
+    skos:prefLabel "Alkalines"@en ;
+    skos:scopeNote "EWC code 20 01 15. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_17> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_17 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 17" ;
+    skos:prefLabel "Photochemicals"@en ;
+    skos:scopeNote "EWC code 20 01 17. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_19> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_19 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 19" ;
+    skos:prefLabel "Pesticides"@en ;
+    skos:scopeNote "EWC code 20 01 19. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_21> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_21 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 21" ;
+    skos:prefLabel "fluorescent tubes and other mercury-containing waste"@en ;
+    skos:scopeNote "EWC code 20 01 21. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_23> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_23 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 23" ;
+    skos:prefLabel "discarded equipment containing chlorofluorocarbons"@en ;
+    skos:scopeNote "EWC code 20 01 23. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_25> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_25 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 25" ;
+    skos:prefLabel "edible oil and fat"@en ;
+    skos:scopeNote "EWC code 20 01 25. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_26> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_26 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 26" ;
+    skos:prefLabel "oil and fat other than those mentioned in 20 01 25"@en ;
+    skos:scopeNote "EWC code 20 01 26. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_27> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_27 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 27" ;
+    skos:prefLabel "paint, inks, adhesives and resins containing hazardous substances"@en ;
+    skos:scopeNote "EWC code 20 01 27. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_28> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_28 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 28" ;
+    skos:prefLabel "paint, inks, adhesives and resins other than those mentioned in 20 01 27"@en ;
+    skos:scopeNote "EWC code 20 01 28. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_29> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_29 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 29" ;
+    skos:prefLabel "detergents containing hazardous substances"@en ;
+    skos:scopeNote "EWC code 20 01 29. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_30> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_30 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 30" ;
+    skos:prefLabel "detergents other than those mentioned in 20 01 29"@en ;
+    skos:scopeNote "EWC code 20 01 30. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_31> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_31 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 31" ;
+    skos:prefLabel "cytotoxic and cytostatic medicines"@en ;
+    skos:scopeNote "EWC code 20 01 31. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_32> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_32 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 32" ;
+    skos:prefLabel "medicines other than those mentioned in 20 01 31"@en ;
+    skos:scopeNote "EWC code 20 01 32. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_33> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_33 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 33" ;
+    skos:prefLabel "batteries and accumulators included in 16 06 01, 16 06 02 or 16 06 03 and unsorted batteries and accumulators containing these batteries"@en ;
+    skos:scopeNote "EWC code 20 01 33. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_34> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_34 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 34" ;
+    skos:prefLabel "batteries and accumulators other than those mentioned in 20 01 33"@en ;
+    skos:scopeNote "EWC code 20 01 34. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_35> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_35 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 35" ;
+    skos:prefLabel "discarded electrical and electronic equipment other than those mentioned in 20 01 21 and 20 01 23 containing hazardous components"@en ;
+    skos:scopeNote "EWC code 20 01 35. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_36> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_36 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 36" ;
+    skos:prefLabel "discarded electrical and electronic equipment other than those mentioned in 20 01 21, 20 01 23 and 20 01 35"@en ;
+    skos:scopeNote "EWC code 20 01 36. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_37> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_37 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 37" ;
+    skos:prefLabel "wood containing hazardous substances"@en ;
+    skos:scopeNote "EWC code 20 01 37. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_38> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_38 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 38" ;
+    skos:prefLabel "wood other than that mentioned in 20 01 37"@en ;
+    skos:scopeNote "EWC code 20 01 38. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_39> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_39 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 39" ;
+    skos:prefLabel "Plastics"@en ;
+    skos:scopeNote "EWC code 20 01 39. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_40> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_40 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 40" ;
+    skos:prefLabel "Metals"@en ;
+    skos:scopeNote "EWC code 20 01 40. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_41> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_41 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 41" ;
+    skos:prefLabel "wastes from chimney sweeping"@en ;
+    skos:scopeNote "EWC code 20 01 41. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_01_99> a skos:Concept ;
+    skos:exactMatch ewco:W20_01_99 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 01 99" ;
+    skos:prefLabel "other fractions not otherwise specified"@en ;
+    skos:scopeNote "EWC code 20 01 99. Six-digit entry in chapter 20 01."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_03_01> a skos:Concept ;
+    skos:editorialNote "English label recovered from an upstream entry where it carried the German language tag (ewc-onto v2025-07-08)."@en ;
+    skos:exactMatch ewco:W20_03_01 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 03 01" ;
+    skos:prefLabel "mixed municipal waste"@en ;
+    skos:scopeNote "EWC code 20 03 01. Six-digit entry in chapter 20 03."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_03_02> a skos:Concept ;
+    skos:exactMatch ewco:W20_03_02 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 03 02" ;
+    skos:prefLabel "waste from markets"@en ;
+    skos:scopeNote "EWC code 20 03 02. Six-digit entry in chapter 20 03."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_03_03> a skos:Concept ;
+    skos:exactMatch ewco:W20_03_03 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 03 03" ;
+    skos:prefLabel "street-cleaning residues"@en ;
+    skos:scopeNote "EWC code 20 03 03. Six-digit entry in chapter 20 03."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_03_04> a skos:Concept ;
+    skos:exactMatch ewco:W20_03_04 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 03 04" ;
+    skos:prefLabel "septic tank sludge"@en ;
+    skos:scopeNote "EWC code 20 03 04. Six-digit entry in chapter 20 03."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_03_06> a skos:Concept ;
+    skos:exactMatch ewco:W20_03_06 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 03 06" ;
+    skos:prefLabel "waste from sewage cleaning"@en ;
+    skos:scopeNote "EWC code 20 03 06. Six-digit entry in chapter 20 03."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_03_07> a skos:Concept ;
+    skos:exactMatch ewco:W20_03_07 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 03 07" ;
+    skos:prefLabel "bulky waste"@en ;
+    skos:scopeNote "EWC code 20 03 07. Six-digit entry in chapter 20 03."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/ewc/20_03_99> a skos:Concept ;
+    skos:exactMatch ewco:W20_03_99 ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ewc> ;
+    skos:notation "20 03 99" ;
+    skos:prefLabel "municipal wastes not otherwise specified"@en ;
+    skos:scopeNote "EWC code 20 03 99. Six-digit entry in chapter 20 03."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ewc> .
+
+<https://vocab.tesseract.academy/waste/scheme/ewc> a skos:ConceptScheme ;
+    dct:license "CC BY 4.0" ;
+    dct:publisher "Kim Schmidt, Marco Selig, Alexandr Uciteli (DBFZ)"@en ;
+    dct:source <https://doi.org/10.5281/zenodo.15348556> ;
+    dct:title "European Waste Catalogue Ontology (ewc-onto) v2025-07-08"@en ;
+    skos:hasTopConcept <https://vocab.tesseract.academy/waste/ewc/15_01_01>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_02>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_03>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_04>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_05>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_06>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_07>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_09>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_10>,
+        <https://vocab.tesseract.academy/waste/ewc/15_01_11>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_01>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_02>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_08>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_10>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_11>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_13>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_14>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_15>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_17>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_19>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_21>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_23>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_25>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_26>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_27>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_28>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_29>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_30>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_31>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_32>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_33>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_34>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_35>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_36>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_37>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_38>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_39>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_40>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_41>,
+        <https://vocab.tesseract.academy/waste/ewc/20_01_99>,
+        <https://vocab.tesseract.academy/waste/ewc/20_03_01>,
+        <https://vocab.tesseract.academy/waste/ewc/20_03_02>,
+        <https://vocab.tesseract.academy/waste/ewc/20_03_03>,
+        <https://vocab.tesseract.academy/waste/ewc/20_03_04>,
+        <https://vocab.tesseract.academy/waste/ewc/20_03_06>,
+        <https://vocab.tesseract.academy/waste/ewc/20_03_07>,
+        <https://vocab.tesseract.academy/waste/ewc/20_03_99> ;
+    skos:prefLabel "EWC / List of Waste codes carrying municipal and packaging composition"@en .
+

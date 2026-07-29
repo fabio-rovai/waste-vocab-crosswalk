@@ -1,0 +1,183 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix w: <https://vocab.tesseract.academy/waste/> .
+
+<https://vocab.tesseract.academy/waste/ram/aluminium> a skos:Concept ;
+    skos:example "aerosols"@en,
+        "bottle lids"@en,
+        "bottles"@en,
+        "cans"@en,
+        "closures"@en,
+        "foil trays"@en,
+        "food containers"@en,
+        "rigid containers"@en,
+        "tubes"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "aluminium"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Green, Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Green",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/fbc-liquid-cartons> a skos:Concept ;
+    skos:example "detergent cartons"@en,
+        "juice cartons"@en,
+        "milk cartons"@en,
+        "plant-based drink cartons"@en,
+        "soap cartons"@en,
+        "soup cartons"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "fibre-based composite materials - liquid cartons"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/fbc-non-liquid-cartons> a skos:Concept ;
+    skos:example "cereal boxes"@en,
+        "coffee cups"@en,
+        "dry food packaging"@en,
+        "moisture-protection boxes"@en,
+        "moulded fibre packs"@en,
+        "snack boxes"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "fibre-based composite materials - non-liquid cartons"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Green, Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Green",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/glass> a skos:Concept ;
+    skos:example "bottles"@en,
+        "cosmetics containers"@en,
+        "jars"@en,
+        "perfume bottles"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "glass"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Green, Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Green",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/other-materials> a skos:Concept ;
+    skos:example "bagasse"@en,
+        "bamboo"@en,
+        "ceramic"@en,
+        "copper"@en,
+        "cork"@en,
+        "hemp"@en,
+        "leather"@en,
+        "natural fibres"@en,
+        "rubber"@en,
+        "silicone"@en,
+        "stone"@en,
+        "textiles"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "other materials"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/paper-or-board> a skos:Concept ;
+    skos:example "cardboard boxes"@en,
+        "corrugated cardboard"@en,
+        "flexible paper packaging"@en,
+        "moulded fibre"@en,
+        "paperboard"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "paper or board"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Green, Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Green",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/plastic-flexibles> a skos:Concept ;
+    skos:example "bags"@en,
+        "crisp packets"@en,
+        "envelopes"@en,
+        "lidding film"@en,
+        "multipack rings"@en,
+        "pouches"@en,
+        "sachets"@en,
+        "sleeves"@en,
+        "wrappers"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "plastic - flexibles"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/plastic-rigids> a skos:Concept ;
+    skos:example "bottles"@en,
+        "cable ties"@en,
+        "caps"@en,
+        "pots"@en,
+        "punnets"@en,
+        "rigid lids"@en,
+        "strapping"@en,
+        "trays"@en,
+        "tubes"@en,
+        "tubs"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "plastic - rigids"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Green, Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Green",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/steel> a skos:Concept ;
+    skos:example "aerosols"@en,
+        "bottle lids"@en,
+        "cans"@en,
+        "closures"@en,
+        "food containers"@en,
+        "rigid containers"@en,
+        "tins"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "steel"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Green, Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Green",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/ram/wood> a skos:Concept ;
+    skos:example "decorative components"@en,
+        "food trays"@en,
+        "pallets"@en,
+        "wooden batons"@en ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    skos:prefLabel "wood"@en ;
+    skos:scopeNote "Assessed group under RAM 2027. Permitted outcomes: Amber, Red."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/ram> ;
+    w:permittedOutcome "Amber",
+        "Red" .
+
+<https://vocab.tesseract.academy/waste/scheme/ram> a skos:ConceptScheme ;
+    dct:license "Open Government Licence v3.0" ;
+    dct:publisher "PackUK / Department for Environment, Food and Rural Affairs"@en ;
+    dct:source <https://www.gov.uk/government/publications/assess-packaging-recyclability-recyclability-assessment-methodology-ram-2027/ram-2027-materials-assessment-guidance> ;
+    dct:title "RAM 2027 materials assessment guidance"@en ;
+    skos:hasTopConcept <https://vocab.tesseract.academy/waste/ram/aluminium>,
+        <https://vocab.tesseract.academy/waste/ram/fbc-liquid-cartons>,
+        <https://vocab.tesseract.academy/waste/ram/fbc-non-liquid-cartons>,
+        <https://vocab.tesseract.academy/waste/ram/glass>,
+        <https://vocab.tesseract.academy/waste/ram/other-materials>,
+        <https://vocab.tesseract.academy/waste/ram/paper-or-board>,
+        <https://vocab.tesseract.academy/waste/ram/plastic-flexibles>,
+        <https://vocab.tesseract.academy/waste/ram/plastic-rigids>,
+        <https://vocab.tesseract.academy/waste/ram/steel>,
+        <https://vocab.tesseract.academy/waste/ram/wood> ;
+    skos:prefLabel "RAM 2027 assessed material and format groups"@en ;
+    w:assessmentStage "Application"@en,
+        "Collection"@en,
+        "Reprocessing"@en,
+        "Sortation"@en .
+

@@ -1,0 +1,26 @@
+{
+  "taco": {
+    "concepts": 88,
+    "triples": 594
+  },
+  "ewc": {
+    "concepts": 47,
+    "triples": 383
+  },
+  "epr": {
+    "concepts": 10,
+    "triples": 66
+  },
+  "ram": {
+    "concepts": 10,
+    "triples": 168
+  },
+  "simpler": {
+    "concepts": 7,
+    "triples": 74
+  },
+  "dwt": {
+    "concepts": 9,
+    "triples": 75
+  }
+}

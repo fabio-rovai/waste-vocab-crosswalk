@@ -1,0 +1,68 @@
+# mapping_set_id: https://vocab.tesseract.academy/waste/mappings/taco-to-simpler
+# license: https://creativecommons.org/licenses/by/4.0/
+# mapping_tool: waste-vocab-crosswalk/src/build_alignment.py
+# subject_source: https://github.com/pedropro/TACO
+# object_source: https://www.gov.uk/guidance/simpler-recycling-workplace-recycling-in-england
+# comment: Derived by rule from expert curation. skos:relatedMatch marks a perception class that does not determine the reported value; sssom:NoMapping marks one the channel cannot represent at all.
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	confidence	comment
+taco:0	Aluminium foil	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	Household aluminium foil. RAM 2027 lists foil trays under aluminium.
+taco:1	Battery	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Portable battery. Out of scope for packaging schemes; a separate producer responsibility regime applies.
+taco:2	Aluminium blister pack	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	TACO names the material as aluminium. Blister packs are commonly aluminium and plastic laminates, so the single-material reading is uncertain.
+taco:3	Carded blister pack	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Card and plastic laminate, which is what fibre-based composite denotes.
+taco:4	Other plastic bottle	skos:broadMatch	simpler:plastic	Plastic	semapv:LexicalMatching	0.95	Supported by the publisher's own format list entry 'bottles'. RAM 2027 lists bottles under plastic rigids.
+taco:5	Clear plastic bottle	skos:broadMatch	simpler:plastic	Plastic	semapv:LexicalMatching	0.95	Supported by the publisher's own format list entry 'bottles'. RAM 2027 lists bottles under plastic rigids.
+taco:6	Glass bottle	skos:broadMatch	simpler:glass	Glass	semapv:ManualMappingCuration	0.80	RAM 2027 lists bottles under glass.
+taco:7	Plastic bottle cap	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	RAM 2027 lists caps under plastic rigids.
+taco:8	Metal bottle cap	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	Both RAM 2027 aluminium and RAM 2027 steel list bottle lids. Vision alone does not separate the two metals.
+taco:9	Broken glass	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Broken glass is not necessarily packaging and is handled as a glass waste stream rather than a packaging item.
+taco:10	Food Can	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	RAM 2027 lists food containers and tins under steel.
+taco:11	Aerosol	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	Both RAM 2027 aluminium and RAM 2027 steel list aerosols.
+taco:12	Drink can	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	Both RAM 2027 aluminium and RAM 2027 steel list cans. Drinks cans are predominantly aluminium in the UK, but the class does not say so.
+taco:13	Toilet tube	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	Cardboard tube. Closest published format is paperboard.
+taco:14	Other carton	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	An unqualified carton may be plain board or a fibre-based composite. The distinction changes the pEPR category and the RAM outcome.
+taco:15	Egg carton	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	RAM 2027 lists moulded fibre under paper or board.
+taco:16	Drink carton	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Liquid carton. RAM 2027 assesses these as fibre-based composite liquid cartons.
+taco:17	Corrugated carton	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	RAM 2027 lists corrugated cardboard under paper or board.
+taco:18	Meal carton	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	A meal carton may be barrier-lined board or plain board.
+taco:19	Pizza box	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	RAM 2027 lists cardboard boxes under paper or board.
+taco:20	Paper cup	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	RAM 2027 lists coffee cups under fibre-based composite non-liquid cartons.
+taco:21	Disposable plastic cup	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Disposable cup. No published RAM format list names cups under plastic.
+taco:22	Foam cup	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Expanded polystyrene cup. No published RAM plastic format list names foam.
+taco:23	Glass cup	skos:broadMatch	simpler:glass	Glass	semapv:ManualMappingCuration	0.80	Drinkware, not packaging.
+taco:24	Other plastic cup	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Disposable cup, material unqualified.
+taco:25	Food waste	skos:broadMatch	simpler:food-waste	Food waste	semapv:ManualMappingCuration	0.80	Food waste. Not packaging; a separately collected stream under Simpler Recycling.
+taco:26	Glass jar	skos:broadMatch	simpler:glass	Glass	semapv:ManualMappingCuration	0.80	RAM 2027 lists jars under glass.
+taco:27	Plastic lid	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	RAM 2027 lists rigid lids under plastic rigids.
+taco:28	Metal lid	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	Both RAM 2027 aluminium and RAM 2027 steel list closures.
+taco:29	Other plastic	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Unqualified plastic. Rigid versus flexible is undetermined, which is exactly the split pEPR years 2 to 4 and RAM 2027 both require.
+taco:30	Magazine paper	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	Printed matter, not packaging.
+taco:31	Tissues	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Tissues are neither packaging nor accepted in the dry recyclable stream.
+taco:32	Wrapping paper	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	RAM 2027 lists flexible paper packaging under paper or board.
+taco:33	Normal paper	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	Loose paper, not packaging.
+taco:34	Paper bag	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	RAM 2027 lists flexible paper packaging under paper or board.
+taco:35	Plastified paper bag	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Plastic-laminated paper bag, which is a fibre-based composite.
+taco:36	Plastic film	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	RAM 2027 lists lidding film under plastic flexibles.
+taco:37	Six pack rings	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	RAM 2027 lists multipack rings under plastic flexibles, notwithstanding that the item is not intuitively flexible.
+taco:38	Garbage bag	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	A bin liner is not packaging of a product.
+taco:39	Other plastic wrapper	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	RAM 2027 lists wrappers under plastic flexibles.
+taco:40	Single-use carrier bag	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	RAM 2027 lists bags under plastic flexibles.
+taco:41	Polypropylene bag	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	RAM 2027 lists bags under plastic flexibles.
+taco:42	Crisp packet	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	RAM 2027 lists crisp packets under plastic flexibles.
+taco:43	Spread tub	skos:broadMatch	simpler:plastic	Plastic	semapv:LexicalMatching	0.95	Supported by the publisher's own format list entry 'tubs'. RAM 2027 lists tubs under plastic rigids.
+taco:44	Tupperware	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Reusable food storage, not packaging.
+taco:45	Disposable food container	skos:broadMatch	simpler:plastic	Plastic	semapv:LexicalMatching	0.95	Supported by the publisher's own format list entry 'trays'. RAM 2027 lists trays under plastic rigids.
+taco:46	Foam food container	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Expanded polystyrene food container. Not named in any RAM plastic format list.
+taco:47	Other plastic container	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Plastic container, format unqualified.
+taco:48	Plastic glooves	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Personal protective item, not packaging.
+taco:49	Plastic utensils	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Single-use cutlery, not packaging.
+taco:50	Pop tab	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	Ring pull from a drinks can. No published format list names it.
+taco:51	Rope & strings	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Rope, not packaging.
+taco:52	Scrap metal	skos:broadMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.80	Scrap metal, not packaging, and the metal is unspecified.
+taco:53	Shoe	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Footwear, not packaging.
+taco:54	Squeezable tube	skos:relatedMatch	simpler:metal	Metal	semapv:ManualMappingCuration	0.50	Both RAM 2027 plastic rigids and RAM 2027 aluminium list tubes.
+taco:54	Squeezable tube	skos:relatedMatch	simpler:plastic	Plastic	semapv:LexicalMatching	0.95	Supported by the publisher's own format list entry 'tubes'. Both RAM 2027 plastic rigids and RAM 2027 aluminium list tubes.
+taco:55	Plastic straw	skos:broadMatch	simpler:plastic	Plastic	semapv:ManualMappingCuration	0.80	Single-use straw, not packaging.
+taco:56	Paper straw	skos:broadMatch	simpler:paper-and-card	Paper and card	semapv:ManualMappingCuration	0.80	Single-use straw, not packaging.
+taco:57	Styrofoam piece	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Fragment of expanded polystyrene. Origin unknown, so packaging status is not established.
+taco:58	Unlabeled litter	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Unlabeled litter. Carries no material information at all.
+taco:59	Cigarette	skos:broadMatch	simpler:residual	Non-recyclable waste (residual)	semapv:ManualMappingCuration	0.80	Cigarette butt, not packaging.

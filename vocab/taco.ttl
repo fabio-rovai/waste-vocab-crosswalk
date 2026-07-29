@@ -1,0 +1,688 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix w: <https://vocab.tesseract.academy/waste/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://vocab.tesseract.academy/waste/taco/class/0> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/aluminium-foil> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Aluminium foil"@en ;
+    w:annotationCount 62 ;
+    w:tacoCategoryId 0 .
+
+<https://vocab.tesseract.academy/waste/taco/class/1> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/battery> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Battery"@en ;
+    w:annotationCount 2 ;
+    w:tacoCategoryId 1 .
+
+<https://vocab.tesseract.academy/waste/taco/class/10> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/can> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Food Can"@en ;
+    w:annotationCount 34 ;
+    w:tacoCategoryId 10 .
+
+<https://vocab.tesseract.academy/waste/taco/class/11> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/can> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Aerosol"@en ;
+    w:annotationCount 10 ;
+    w:tacoCategoryId 11 .
+
+<https://vocab.tesseract.academy/waste/taco/class/12> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/can> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Drink can"@en ;
+    w:annotationCount 229 ;
+    w:tacoCategoryId 12 .
+
+<https://vocab.tesseract.academy/waste/taco/class/13> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/carton> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Toilet tube"@en ;
+    w:annotationCount 5 ;
+    w:tacoCategoryId 13 .
+
+<https://vocab.tesseract.academy/waste/taco/class/14> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/carton> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Other carton"@en ;
+    w:annotationCount 93 ;
+    w:tacoCategoryId 14 .
+
+<https://vocab.tesseract.academy/waste/taco/class/15> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/carton> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Egg carton"@en ;
+    w:annotationCount 11 ;
+    w:tacoCategoryId 15 .
+
+<https://vocab.tesseract.academy/waste/taco/class/16> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/carton> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Drink carton"@en ;
+    w:annotationCount 45 ;
+    w:tacoCategoryId 16 .
+
+<https://vocab.tesseract.academy/waste/taco/class/17> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/carton> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Corrugated carton"@en ;
+    w:annotationCount 64 ;
+    w:tacoCategoryId 17 .
+
+<https://vocab.tesseract.academy/waste/taco/class/18> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/carton> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Meal carton"@en ;
+    w:annotationCount 30 ;
+    w:tacoCategoryId 18 .
+
+<https://vocab.tesseract.academy/waste/taco/class/19> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/carton> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Pizza box"@en ;
+    w:annotationCount 3 ;
+    w:tacoCategoryId 19 .
+
+<https://vocab.tesseract.academy/waste/taco/class/2> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/blister-pack> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Aluminium blister pack"@en ;
+    w:annotationCount 6 ;
+    w:tacoCategoryId 2 .
+
+<https://vocab.tesseract.academy/waste/taco/class/20> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/cup> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Paper cup"@en ;
+    w:annotationCount 67 ;
+    w:tacoCategoryId 20 .
+
+<https://vocab.tesseract.academy/waste/taco/class/21> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/cup> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Disposable plastic cup"@en ;
+    w:annotationCount 104 ;
+    w:tacoCategoryId 21 .
+
+<https://vocab.tesseract.academy/waste/taco/class/22> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/cup> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Foam cup"@en ;
+    w:annotationCount 13 ;
+    w:tacoCategoryId 22 .
+
+<https://vocab.tesseract.academy/waste/taco/class/23> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/cup> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Glass cup"@en ;
+    w:annotationCount 6 ;
+    w:tacoCategoryId 23 .
+
+<https://vocab.tesseract.academy/waste/taco/class/24> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/cup> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Other plastic cup"@en ;
+    w:annotationCount 2 ;
+    w:tacoCategoryId 24 .
+
+<https://vocab.tesseract.academy/waste/taco/class/25> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/food-waste> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Food waste"@en ;
+    w:annotationCount 8 ;
+    w:tacoCategoryId 25 .
+
+<https://vocab.tesseract.academy/waste/taco/class/26> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/glass-jar> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Glass jar"@en ;
+    w:annotationCount 6 ;
+    w:tacoCategoryId 26 .
+
+<https://vocab.tesseract.academy/waste/taco/class/27> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/lid> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Plastic lid"@en ;
+    w:annotationCount 77 ;
+    w:tacoCategoryId 27 .
+
+<https://vocab.tesseract.academy/waste/taco/class/28> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/lid> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Metal lid"@en ;
+    w:annotationCount 10 ;
+    w:tacoCategoryId 28 .
+
+<https://vocab.tesseract.academy/waste/taco/class/29> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/other-plastic> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Other plastic"@en ;
+    w:annotationCount 273 ;
+    w:tacoCategoryId 29 .
+
+<https://vocab.tesseract.academy/waste/taco/class/3> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/blister-pack> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Carded blister pack"@en ;
+    w:annotationCount 1 ;
+    w:tacoCategoryId 3 .
+
+<https://vocab.tesseract.academy/waste/taco/class/30> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/paper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Magazine paper"@en ;
+    w:annotationCount 12 ;
+    w:tacoCategoryId 30 .
+
+<https://vocab.tesseract.academy/waste/taco/class/31> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/paper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Tissues"@en ;
+    w:annotationCount 42 ;
+    w:tacoCategoryId 31 .
+
+<https://vocab.tesseract.academy/waste/taco/class/32> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/paper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Wrapping paper"@en ;
+    w:annotationCount 12 ;
+    w:tacoCategoryId 32 .
+
+<https://vocab.tesseract.academy/waste/taco/class/33> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/paper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Normal paper"@en ;
+    w:annotationCount 82 ;
+    w:tacoCategoryId 33 .
+
+<https://vocab.tesseract.academy/waste/taco/class/34> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/paper-bag> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Paper bag"@en ;
+    w:annotationCount 27 ;
+    w:tacoCategoryId 34 .
+
+<https://vocab.tesseract.academy/waste/taco/class/35> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/paper-bag> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Plastified paper bag"@en ;
+    w:annotationCount 0 ;
+    w:tacoCategoryId 35 .
+
+<https://vocab.tesseract.academy/waste/taco/class/36> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Plastic film"@en ;
+    w:annotationCount 451 ;
+    w:tacoCategoryId 36 .
+
+<https://vocab.tesseract.academy/waste/taco/class/37> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Six pack rings"@en ;
+    w:annotationCount 5 ;
+    w:tacoCategoryId 37 .
+
+<https://vocab.tesseract.academy/waste/taco/class/38> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Garbage bag"@en ;
+    w:annotationCount 31 ;
+    w:tacoCategoryId 38 .
+
+<https://vocab.tesseract.academy/waste/taco/class/39> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Other plastic wrapper"@en ;
+    w:annotationCount 260 ;
+    w:tacoCategoryId 39 .
+
+<https://vocab.tesseract.academy/waste/taco/class/4> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/bottle> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Other plastic bottle"@en ;
+    w:annotationCount 50 ;
+    w:tacoCategoryId 4 .
+
+<https://vocab.tesseract.academy/waste/taco/class/40> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Single-use carrier bag"@en ;
+    w:annotationCount 61 ;
+    w:tacoCategoryId 40 .
+
+<https://vocab.tesseract.academy/waste/taco/class/41> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Polypropylene bag"@en ;
+    w:annotationCount 3 ;
+    w:tacoCategoryId 41 .
+
+<https://vocab.tesseract.academy/waste/taco/class/42> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Crisp packet"@en ;
+    w:annotationCount 39 ;
+    w:tacoCategoryId 42 .
+
+<https://vocab.tesseract.academy/waste/taco/class/43> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-container> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Spread tub"@en ;
+    w:annotationCount 9 ;
+    w:tacoCategoryId 43 .
+
+<https://vocab.tesseract.academy/waste/taco/class/44> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-container> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Tupperware"@en ;
+    w:annotationCount 4 ;
+    w:tacoCategoryId 44 .
+
+<https://vocab.tesseract.academy/waste/taco/class/45> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-container> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Disposable food container"@en ;
+    w:annotationCount 38 ;
+    w:tacoCategoryId 45 .
+
+<https://vocab.tesseract.academy/waste/taco/class/46> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-container> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Foam food container"@en ;
+    w:annotationCount 15 ;
+    w:tacoCategoryId 46 .
+
+<https://vocab.tesseract.academy/waste/taco/class/47> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-container> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Other plastic container"@en ;
+    w:annotationCount 6 ;
+    w:tacoCategoryId 47 .
+
+<https://vocab.tesseract.academy/waste/taco/class/48> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-glooves> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Plastic glooves"@en ;
+    w:annotationCount 4 ;
+    w:tacoCategoryId 48 .
+
+<https://vocab.tesseract.academy/waste/taco/class/49> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/plastic-utensils> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Plastic utensils"@en ;
+    w:annotationCount 37 ;
+    w:tacoCategoryId 49 .
+
+<https://vocab.tesseract.academy/waste/taco/class/5> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/bottle> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Clear plastic bottle"@en ;
+    w:annotationCount 285 ;
+    w:tacoCategoryId 5 .
+
+<https://vocab.tesseract.academy/waste/taco/class/50> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/pop-tab> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Pop tab"@en ;
+    w:annotationCount 99 ;
+    w:tacoCategoryId 50 .
+
+<https://vocab.tesseract.academy/waste/taco/class/51> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/rope-strings> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Rope & strings"@en ;
+    w:annotationCount 29 ;
+    w:tacoCategoryId 51 .
+
+<https://vocab.tesseract.academy/waste/taco/class/52> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/scrap-metal> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Scrap metal"@en ;
+    w:annotationCount 20 ;
+    w:tacoCategoryId 52 .
+
+<https://vocab.tesseract.academy/waste/taco/class/53> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/shoe> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Shoe"@en ;
+    w:annotationCount 7 ;
+    w:tacoCategoryId 53 .
+
+<https://vocab.tesseract.academy/waste/taco/class/54> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/squeezable-tube> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Squeezable tube"@en ;
+    w:annotationCount 7 ;
+    w:tacoCategoryId 54 .
+
+<https://vocab.tesseract.academy/waste/taco/class/55> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/straw> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Plastic straw"@en ;
+    w:annotationCount 157 ;
+    w:tacoCategoryId 55 .
+
+<https://vocab.tesseract.academy/waste/taco/class/56> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/straw> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Paper straw"@en ;
+    w:annotationCount 4 ;
+    w:tacoCategoryId 56 .
+
+<https://vocab.tesseract.academy/waste/taco/class/57> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/styrofoam-piece> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Styrofoam piece"@en ;
+    w:annotationCount 112 ;
+    w:tacoCategoryId 57 .
+
+<https://vocab.tesseract.academy/waste/taco/class/58> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/unlabeled-litter> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Unlabeled litter"@en ;
+    w:annotationCount 517 ;
+    w:tacoCategoryId 58 .
+
+<https://vocab.tesseract.academy/waste/taco/class/59> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/cigarette> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Cigarette"@en ;
+    w:annotationCount 667 ;
+    w:tacoCategoryId 59 .
+
+<https://vocab.tesseract.academy/waste/taco/class/6> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/bottle> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Glass bottle"@en ;
+    w:annotationCount 104 ;
+    w:tacoCategoryId 6 .
+
+<https://vocab.tesseract.academy/waste/taco/class/7> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/bottle-cap> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Plastic bottle cap"@en ;
+    w:annotationCount 209 ;
+    w:tacoCategoryId 7 .
+
+<https://vocab.tesseract.academy/waste/taco/class/8> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/bottle-cap> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Metal bottle cap"@en ;
+    w:annotationCount 80 ;
+    w:tacoCategoryId 8 .
+
+<https://vocab.tesseract.academy/waste/taco/class/9> a skos:Concept ;
+    skos:broader <https://vocab.tesseract.academy/waste/taco/super/broken-glass> ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:prefLabel "Broken glass"@en ;
+    w:annotationCount 138 ;
+    w:tacoCategoryId 9 .
+
+<https://vocab.tesseract.academy/waste/taco/super/aluminium-foil> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/0> ;
+    skos:prefLabel "Aluminium foil"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/battery> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/1> ;
+    skos:prefLabel "Battery"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/broken-glass> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/9> ;
+    skos:prefLabel "Broken glass"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/cigarette> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/59> ;
+    skos:prefLabel "Cigarette"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/food-waste> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/25> ;
+    skos:prefLabel "Food waste"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/glass-jar> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/26> ;
+    skos:prefLabel "Glass jar"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/other-plastic> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/29> ;
+    skos:prefLabel "Other plastic"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/plastic-glooves> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/48> ;
+    skos:prefLabel "Plastic glooves"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/plastic-utensils> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/49> ;
+    skos:prefLabel "Plastic utensils"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/pop-tab> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/50> ;
+    skos:prefLabel "Pop tab"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/rope-strings> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/51> ;
+    skos:prefLabel "Rope & strings"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/scrap-metal> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/52> ;
+    skos:prefLabel "Scrap metal"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/shoe> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/53> ;
+    skos:prefLabel "Shoe"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/squeezable-tube> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/54> ;
+    skos:prefLabel "Squeezable tube"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/styrofoam-piece> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/57> ;
+    skos:prefLabel "Styrofoam piece"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/unlabeled-litter> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/58> ;
+    skos:prefLabel "Unlabeled litter"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/blister-pack> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/2>,
+        <https://vocab.tesseract.academy/waste/taco/class/3> ;
+    skos:prefLabel "Blister pack"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/bottle-cap> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/7>,
+        <https://vocab.tesseract.academy/waste/taco/class/8> ;
+    skos:prefLabel "Bottle cap"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/lid> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/27>,
+        <https://vocab.tesseract.academy/waste/taco/class/28> ;
+    skos:prefLabel "Lid"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/paper-bag> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/34>,
+        <https://vocab.tesseract.academy/waste/taco/class/35> ;
+    skos:prefLabel "Paper bag"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/straw> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/55>,
+        <https://vocab.tesseract.academy/waste/taco/class/56> ;
+    skos:prefLabel "Straw"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/bottle> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/4>,
+        <https://vocab.tesseract.academy/waste/taco/class/5>,
+        <https://vocab.tesseract.academy/waste/taco/class/6> ;
+    skos:prefLabel "Bottle"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/can> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/10>,
+        <https://vocab.tesseract.academy/waste/taco/class/11>,
+        <https://vocab.tesseract.academy/waste/taco/class/12> ;
+    skos:prefLabel "Can"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/paper> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/30>,
+        <https://vocab.tesseract.academy/waste/taco/class/31>,
+        <https://vocab.tesseract.academy/waste/taco/class/32>,
+        <https://vocab.tesseract.academy/waste/taco/class/33> ;
+    skos:prefLabel "Paper"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/cup> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/20>,
+        <https://vocab.tesseract.academy/waste/taco/class/21>,
+        <https://vocab.tesseract.academy/waste/taco/class/22>,
+        <https://vocab.tesseract.academy/waste/taco/class/23>,
+        <https://vocab.tesseract.academy/waste/taco/class/24> ;
+    skos:prefLabel "Cup"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/plastic-container> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/43>,
+        <https://vocab.tesseract.academy/waste/taco/class/44>,
+        <https://vocab.tesseract.academy/waste/taco/class/45>,
+        <https://vocab.tesseract.academy/waste/taco/class/46>,
+        <https://vocab.tesseract.academy/waste/taco/class/47> ;
+    skos:prefLabel "Plastic container"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/carton> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/13>,
+        <https://vocab.tesseract.academy/waste/taco/class/14>,
+        <https://vocab.tesseract.academy/waste/taco/class/15>,
+        <https://vocab.tesseract.academy/waste/taco/class/16>,
+        <https://vocab.tesseract.academy/waste/taco/class/17>,
+        <https://vocab.tesseract.academy/waste/taco/class/18>,
+        <https://vocab.tesseract.academy/waste/taco/class/19> ;
+    skos:prefLabel "Carton"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper> a skos:Concept ;
+    skos:inScheme <https://vocab.tesseract.academy/waste/scheme/taco> ;
+    skos:narrower <https://vocab.tesseract.academy/waste/taco/class/36>,
+        <https://vocab.tesseract.academy/waste/taco/class/37>,
+        <https://vocab.tesseract.academy/waste/taco/class/38>,
+        <https://vocab.tesseract.academy/waste/taco/class/39>,
+        <https://vocab.tesseract.academy/waste/taco/class/40>,
+        <https://vocab.tesseract.academy/waste/taco/class/41>,
+        <https://vocab.tesseract.academy/waste/taco/class/42> ;
+    skos:prefLabel "Plastic bag & wrapper"@en ;
+    skos:scopeNote "TACO supercategory: a grouping of annotated litter classes."@en ;
+    skos:topConceptOf <https://vocab.tesseract.academy/waste/scheme/taco> .
+
+<https://vocab.tesseract.academy/waste/scheme/taco> a skos:ConceptScheme ;
+    dct:license "MIT (annotations)" ;
+    dct:publisher "Pedro F. Proenca and Pedro Simoes"@en ;
+    dct:source <https://github.com/pedropro/TACO> ;
+    dct:title "TACO: Trash Annotations in Context"@en ;
+    skos:hasTopConcept <https://vocab.tesseract.academy/waste/taco/super/aluminium-foil>,
+        <https://vocab.tesseract.academy/waste/taco/super/battery>,
+        <https://vocab.tesseract.academy/waste/taco/super/blister-pack>,
+        <https://vocab.tesseract.academy/waste/taco/super/bottle>,
+        <https://vocab.tesseract.academy/waste/taco/super/bottle-cap>,
+        <https://vocab.tesseract.academy/waste/taco/super/broken-glass>,
+        <https://vocab.tesseract.academy/waste/taco/super/can>,
+        <https://vocab.tesseract.academy/waste/taco/super/carton>,
+        <https://vocab.tesseract.academy/waste/taco/super/cigarette>,
+        <https://vocab.tesseract.academy/waste/taco/super/cup>,
+        <https://vocab.tesseract.academy/waste/taco/super/food-waste>,
+        <https://vocab.tesseract.academy/waste/taco/super/glass-jar>,
+        <https://vocab.tesseract.academy/waste/taco/super/lid>,
+        <https://vocab.tesseract.academy/waste/taco/super/other-plastic>,
+        <https://vocab.tesseract.academy/waste/taco/super/paper>,
+        <https://vocab.tesseract.academy/waste/taco/super/paper-bag>,
+        <https://vocab.tesseract.academy/waste/taco/super/plastic-bag-wrapper>,
+        <https://vocab.tesseract.academy/waste/taco/super/plastic-container>,
+        <https://vocab.tesseract.academy/waste/taco/super/plastic-glooves>,
+        <https://vocab.tesseract.academy/waste/taco/super/plastic-utensils>,
+        <https://vocab.tesseract.academy/waste/taco/super/pop-tab>,
+        <https://vocab.tesseract.academy/waste/taco/super/rope-strings>,
+        <https://vocab.tesseract.academy/waste/taco/super/scrap-metal>,
+        <https://vocab.tesseract.academy/waste/taco/super/shoe>,
+        <https://vocab.tesseract.academy/waste/taco/super/squeezable-tube>,
+        <https://vocab.tesseract.academy/waste/taco/super/straw>,
+        <https://vocab.tesseract.academy/waste/taco/super/styrofoam-piece>,
+        <https://vocab.tesseract.academy/waste/taco/super/unlabeled-litter> ;
+    skos:prefLabel "TACO litter classes (perception vocabulary)"@en .
+
