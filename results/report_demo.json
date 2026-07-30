@@ -1,0 +1,2582 @@
+{
+  "composition_source": "TACO annotation counts (item counts, not tonnages)",
+  "reports": {
+    "ewc": {
+      "channel": "ewc",
+      "total_input_mass": 4784.0,
+      "reported_categories": 11,
+      "mass_not_representable": 0.0,
+      "share_not_representable": 0.0,
+      "mass_in_undetermined_classes": 130.0,
+      "share_in_undetermined_classes": 0.0272,
+      "unknown_subjects": [],
+      "lines": [
+        {
+          "category": "ewc:15_01_02",
+          "label": "plastic packaging",
+          "certain": 1900.0,
+          "possible_additional": 7.0,
+          "interval": [
+            1900.0,
+            1907.0
+          ],
+          "width_as_share_of_total": 0.0015,
+          "provenance": [
+            {
+              "subject_id": "taco:21",
+              "subject_label": "Disposable plastic cup",
+              "mass": 104.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:22",
+              "subject_label": "Foam cup",
+              "mass": 13.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:24",
+              "subject_label": "Other plastic cup",
+              "mass": 2.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:27",
+              "subject_label": "Plastic lid",
+              "mass": 77.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:29",
+              "subject_label": "Other plastic",
+              "mass": 273.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:36",
+              "subject_label": "Plastic film",
+              "mass": 451.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:37",
+              "subject_label": "Six pack rings",
+              "mass": 5.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:39",
+              "subject_label": "Other plastic wrapper",
+              "mass": 260.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:4",
+              "subject_label": "Other plastic bottle",
+              "mass": 50.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:40",
+              "subject_label": "Single-use carrier bag",
+              "mass": 61.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:41",
+              "subject_label": "Polypropylene bag",
+              "mass": 3.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:42",
+              "subject_label": "Crisp packet",
+              "mass": 39.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:43",
+              "subject_label": "Spread tub",
+              "mass": 9.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:45",
+              "subject_label": "Disposable food container",
+              "mass": 38.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:46",
+              "subject_label": "Foam food container",
+              "mass": 15.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:47",
+              "subject_label": "Other plastic container",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:5",
+              "subject_label": "Clear plastic bottle",
+              "mass": 285.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:54",
+              "subject_label": "Squeezable tube",
+              "mass": 7.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ewc:15_01_02",
+                "ewc:15_01_04"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:7",
+              "subject_label": "Plastic bottle cap",
+              "mass": 209.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:20_03_01",
+          "label": "mixed municipal waste",
+          "certain": 1222.0,
+          "possible_additional": 0.0,
+          "interval": [
+            1222.0,
+            1222.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:1",
+              "subject_label": "Battery",
+              "mass": 2.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:51",
+              "subject_label": "Rope & strings",
+              "mass": 29.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:53",
+              "subject_label": "Shoe",
+              "mass": 7.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:58",
+              "subject_label": "Unlabeled litter",
+              "mass": 517.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:59",
+              "subject_label": "Cigarette",
+              "mass": 667.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:15_01_04",
+          "label": "metallic packaging",
+          "certain": 530.0,
+          "possible_additional": 7.0,
+          "interval": [
+            530.0,
+            537.0
+          ],
+          "width_as_share_of_total": 0.0015,
+          "provenance": [
+            {
+              "subject_id": "taco:0",
+              "subject_label": "Aluminium foil",
+              "mass": 62.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:10",
+              "subject_label": "Food Can",
+              "mass": 34.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:11",
+              "subject_label": "Aerosol",
+              "mass": 10.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:12",
+              "subject_label": "Drink can",
+              "mass": 229.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:2",
+              "subject_label": "Aluminium blister pack",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:28",
+              "subject_label": "Metal lid",
+              "mass": 10.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:50",
+              "subject_label": "Pop tab",
+              "mass": 99.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:54",
+              "subject_label": "Squeezable tube",
+              "mass": 7.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ewc:15_01_02",
+                "ewc:15_01_04"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:8",
+              "subject_label": "Metal bottle cap",
+              "mass": 80.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:20_01_39",
+          "label": "Plastics",
+          "certain": 345.0,
+          "possible_additional": 0.0,
+          "interval": [
+            345.0,
+            345.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:38",
+              "subject_label": "Garbage bag",
+              "mass": 31.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:44",
+              "subject_label": "Tupperware",
+              "mass": 4.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:48",
+              "subject_label": "Plastic glooves",
+              "mass": 4.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:49",
+              "subject_label": "Plastic utensils",
+              "mass": 37.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:55",
+              "subject_label": "Plastic straw",
+              "mass": 157.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:57",
+              "subject_label": "Styrofoam piece",
+              "mass": 112.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:15_01_01",
+          "label": "paper and cardboard packaging",
+          "certain": 122.0,
+          "possible_additional": 123.0,
+          "interval": [
+            122.0,
+            245.0
+          ],
+          "width_as_share_of_total": 0.0257,
+          "provenance": [
+            {
+              "subject_id": "taco:13",
+              "subject_label": "Toilet tube",
+              "mass": 5.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:14",
+              "subject_label": "Other carton",
+              "mass": 93.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ewc:15_01_01",
+                "ewc:15_01_05"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:15",
+              "subject_label": "Egg carton",
+              "mass": 11.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:17",
+              "subject_label": "Corrugated carton",
+              "mass": 64.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:18",
+              "subject_label": "Meal carton",
+              "mass": 30.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ewc:15_01_01",
+                "ewc:15_01_05"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:19",
+              "subject_label": "Pizza box",
+              "mass": 3.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:32",
+              "subject_label": "Wrapping paper",
+              "mass": 12.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:34",
+              "subject_label": "Paper bag",
+              "mass": 27.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:15_01_05",
+          "label": "composite packaging",
+          "certain": 113.0,
+          "possible_additional": 123.0,
+          "interval": [
+            113.0,
+            236.0
+          ],
+          "width_as_share_of_total": 0.0257,
+          "provenance": [
+            {
+              "subject_id": "taco:14",
+              "subject_label": "Other carton",
+              "mass": 93.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ewc:15_01_01",
+                "ewc:15_01_05"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:16",
+              "subject_label": "Drink carton",
+              "mass": 45.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:18",
+              "subject_label": "Meal carton",
+              "mass": 30.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ewc:15_01_01",
+                "ewc:15_01_05"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:20",
+              "subject_label": "Paper cup",
+              "mass": 67.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:3",
+              "subject_label": "Carded blister pack",
+              "mass": 1.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:20_01_02",
+          "label": "Glass",
+          "certain": 144.0,
+          "possible_additional": 0.0,
+          "interval": [
+            144.0,
+            144.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:23",
+              "subject_label": "Glass cup",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:9",
+              "subject_label": "Broken glass",
+              "mass": 138.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:20_01_01",
+          "label": "paper and cardboard",
+          "certain": 140.0,
+          "possible_additional": 0.0,
+          "interval": [
+            140.0,
+            140.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:30",
+              "subject_label": "Magazine paper",
+              "mass": 12.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:31",
+              "subject_label": "Tissues",
+              "mass": 42.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:33",
+              "subject_label": "Normal paper",
+              "mass": 82.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:56",
+              "subject_label": "Paper straw",
+              "mass": 4.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:15_01_07",
+          "label": "glass packaging",
+          "certain": 110.0,
+          "possible_additional": 0.0,
+          "interval": [
+            110.0,
+            110.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:26",
+              "subject_label": "Glass jar",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:6",
+              "subject_label": "Glass bottle",
+              "mass": 104.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:20_01_40",
+          "label": "Metals",
+          "certain": 20.0,
+          "possible_additional": 0.0,
+          "interval": [
+            20.0,
+            20.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:52",
+              "subject_label": "Scrap metal",
+              "mass": 20.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ewc:20_01_08",
+          "label": "biodegradable kitchen and canteen waste",
+          "certain": 8.0,
+          "possible_additional": 0.0,
+          "interval": [
+            8.0,
+            8.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:25",
+              "subject_label": "Food waste",
+              "mass": 8.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        }
+      ],
+      "not_representable_detail": []
+    },
+    "epr": {
+      "channel": "epr",
+      "total_input_mass": 4784.0,
+      "reported_categories": 8,
+      "mass_not_representable": 1879.0,
+      "share_not_representable": 0.3928,
+      "mass_in_undetermined_classes": 459.0,
+      "share_in_undetermined_classes": 0.0959,
+      "unknown_subjects": [],
+      "lines": [
+        {
+          "category": "epr:plastic-flexible",
+          "label": "plastic - flexible",
+          "certain": 819.0,
+          "possible_additional": 0.0,
+          "interval": [
+            819.0,
+            819.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:36",
+              "subject_label": "Plastic film",
+              "mass": 451.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:37",
+              "subject_label": "Six pack rings",
+              "mass": 5.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:39",
+              "subject_label": "Other plastic wrapper",
+              "mass": 260.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:40",
+              "subject_label": "Single-use carrier bag",
+              "mass": 61.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:41",
+              "subject_label": "Polypropylene bag",
+              "mass": 3.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:42",
+              "subject_label": "Crisp packet",
+              "mass": 39.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "epr:plastic-rigid",
+          "label": "plastic - rigid",
+          "certain": 780.0,
+          "possible_additional": 7.0,
+          "interval": [
+            780.0,
+            787.0
+          ],
+          "width_as_share_of_total": 0.0015,
+          "provenance": [
+            {
+              "subject_id": "taco:21",
+              "subject_label": "Disposable plastic cup",
+              "mass": 104.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:24",
+              "subject_label": "Other plastic cup",
+              "mass": 2.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:27",
+              "subject_label": "Plastic lid",
+              "mass": 77.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:4",
+              "subject_label": "Other plastic bottle",
+              "mass": 50.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:43",
+              "subject_label": "Spread tub",
+              "mass": 9.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:45",
+              "subject_label": "Disposable food container",
+              "mass": 38.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:47",
+              "subject_label": "Other plastic container",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:5",
+              "subject_label": "Clear plastic bottle",
+              "mass": 285.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:54",
+              "subject_label": "Squeezable tube",
+              "mass": 7.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:plastic-rigid"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:7",
+              "subject_label": "Plastic bottle cap",
+              "mass": 209.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "epr:aluminium",
+          "label": "Aluminium",
+          "certain": 167.0,
+          "possible_additional": 336.0,
+          "interval": [
+            167.0,
+            503.0
+          ],
+          "width_as_share_of_total": 0.0702,
+          "provenance": [
+            {
+              "subject_id": "taco:0",
+              "subject_label": "Aluminium foil",
+              "mass": 62.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:11",
+              "subject_label": "Aerosol",
+              "mass": 10.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:steel"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:12",
+              "subject_label": "Drink can",
+              "mass": 229.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:steel"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:2",
+              "subject_label": "Aluminium blister pack",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:28",
+              "subject_label": "Metal lid",
+              "mass": 10.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:steel"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:50",
+              "subject_label": "Pop tab",
+              "mass": 99.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:54",
+              "subject_label": "Squeezable tube",
+              "mass": 7.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:plastic-rigid"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:8",
+              "subject_label": "Metal bottle cap",
+              "mass": 80.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:steel"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            }
+          ]
+        },
+        {
+          "category": "epr:steel",
+          "label": "Steel",
+          "certain": 34.0,
+          "possible_additional": 329.0,
+          "interval": [
+            34.0,
+            363.0
+          ],
+          "width_as_share_of_total": 0.0688,
+          "provenance": [
+            {
+              "subject_id": "taco:10",
+              "subject_label": "Food Can",
+              "mass": 34.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:11",
+              "subject_label": "Aerosol",
+              "mass": 10.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:steel"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:12",
+              "subject_label": "Drink can",
+              "mass": 229.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:steel"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:28",
+              "subject_label": "Metal lid",
+              "mass": 10.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:steel"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:8",
+              "subject_label": "Metal bottle cap",
+              "mass": 80.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:aluminium",
+                "epr:steel"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            }
+          ]
+        },
+        {
+          "category": "epr:plastic",
+          "label": "Plastic",
+          "certain": 301.0,
+          "possible_additional": 0.0,
+          "interval": [
+            301.0,
+            301.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:22",
+              "subject_label": "Foam cup",
+              "mass": 13.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:29",
+              "subject_label": "Other plastic",
+              "mass": 273.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:46",
+              "subject_label": "Foam food container",
+              "mass": 15.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "epr:paper-and-card",
+          "label": "Paper and card",
+          "certain": 122.0,
+          "possible_additional": 123.0,
+          "interval": [
+            122.0,
+            245.0
+          ],
+          "width_as_share_of_total": 0.0257,
+          "provenance": [
+            {
+              "subject_id": "taco:13",
+              "subject_label": "Toilet tube",
+              "mass": 5.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:14",
+              "subject_label": "Other carton",
+              "mass": 93.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:fibre-based-composite",
+                "epr:paper-and-card"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:15",
+              "subject_label": "Egg carton",
+              "mass": 11.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:17",
+              "subject_label": "Corrugated carton",
+              "mass": 64.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:18",
+              "subject_label": "Meal carton",
+              "mass": 30.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:fibre-based-composite",
+                "epr:paper-and-card"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:19",
+              "subject_label": "Pizza box",
+              "mass": 3.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:32",
+              "subject_label": "Wrapping paper",
+              "mass": 12.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:34",
+              "subject_label": "Paper bag",
+              "mass": 27.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "epr:fibre-based-composite",
+          "label": "Fibre-based composite",
+          "certain": 113.0,
+          "possible_additional": 123.0,
+          "interval": [
+            113.0,
+            236.0
+          ],
+          "width_as_share_of_total": 0.0257,
+          "provenance": [
+            {
+              "subject_id": "taco:14",
+              "subject_label": "Other carton",
+              "mass": 93.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:fibre-based-composite",
+                "epr:paper-and-card"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:16",
+              "subject_label": "Drink carton",
+              "mass": 45.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:18",
+              "subject_label": "Meal carton",
+              "mass": 30.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "epr:fibre-based-composite",
+                "epr:paper-and-card"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:20",
+              "subject_label": "Paper cup",
+              "mass": 67.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:3",
+              "subject_label": "Carded blister pack",
+              "mass": 1.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "epr:glass",
+          "label": "Glass",
+          "certain": 110.0,
+          "possible_additional": 0.0,
+          "interval": [
+            110.0,
+            110.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:26",
+              "subject_label": "Glass jar",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:6",
+              "subject_label": "Glass bottle",
+              "mass": 104.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        }
+      ],
+      "not_representable_detail": [
+        {
+          "subject_id": "taco:1",
+          "subject_label": "Battery",
+          "mass": 2.0,
+          "reason": "Out of scope for this channel. Portable battery. Out of scope for packaging schemes; a separate producer responsibility regime applies."
+        },
+        {
+          "subject_id": "taco:23",
+          "subject_label": "Glass cup",
+          "mass": 6.0,
+          "reason": "Out of scope for this channel. Drinkware, not packaging."
+        },
+        {
+          "subject_id": "taco:25",
+          "subject_label": "Food waste",
+          "mass": 8.0,
+          "reason": "Out of scope for this channel. Food waste. Not packaging; a separately collected stream under Simpler Recycling."
+        },
+        {
+          "subject_id": "taco:30",
+          "subject_label": "Magazine paper",
+          "mass": 12.0,
+          "reason": "Out of scope for this channel. Printed matter, not packaging."
+        },
+        {
+          "subject_id": "taco:31",
+          "subject_label": "Tissues",
+          "mass": 42.0,
+          "reason": "Out of scope for this channel. Tissues are neither packaging nor accepted in the dry recyclable stream."
+        },
+        {
+          "subject_id": "taco:33",
+          "subject_label": "Normal paper",
+          "mass": 82.0,
+          "reason": "Out of scope for this channel. Loose paper, not packaging."
+        },
+        {
+          "subject_id": "taco:38",
+          "subject_label": "Garbage bag",
+          "mass": 31.0,
+          "reason": "Out of scope for this channel. A bin liner is not packaging of a product."
+        },
+        {
+          "subject_id": "taco:44",
+          "subject_label": "Tupperware",
+          "mass": 4.0,
+          "reason": "Out of scope for this channel. Reusable food storage, not packaging."
+        },
+        {
+          "subject_id": "taco:48",
+          "subject_label": "Plastic glooves",
+          "mass": 4.0,
+          "reason": "Out of scope for this channel. Personal protective item, not packaging."
+        },
+        {
+          "subject_id": "taco:49",
+          "subject_label": "Plastic utensils",
+          "mass": 37.0,
+          "reason": "Out of scope for this channel. Single-use cutlery, not packaging."
+        },
+        {
+          "subject_id": "taco:51",
+          "subject_label": "Rope & strings",
+          "mass": 29.0,
+          "reason": "Out of scope for this channel. Rope, not packaging."
+        },
+        {
+          "subject_id": "taco:52",
+          "subject_label": "Scrap metal",
+          "mass": 20.0,
+          "reason": "Out of scope for this channel. Scrap metal, not packaging, and the metal is unspecified."
+        },
+        {
+          "subject_id": "taco:53",
+          "subject_label": "Shoe",
+          "mass": 7.0,
+          "reason": "Out of scope for this channel. Footwear, not packaging."
+        },
+        {
+          "subject_id": "taco:55",
+          "subject_label": "Plastic straw",
+          "mass": 157.0,
+          "reason": "Out of scope for this channel. Single-use straw, not packaging."
+        },
+        {
+          "subject_id": "taco:56",
+          "subject_label": "Paper straw",
+          "mass": 4.0,
+          "reason": "Out of scope for this channel. Single-use straw, not packaging."
+        },
+        {
+          "subject_id": "taco:57",
+          "subject_label": "Styrofoam piece",
+          "mass": 112.0,
+          "reason": "Out of scope for this channel. Fragment of expanded polystyrene. Origin unknown, so packaging status is not established."
+        },
+        {
+          "subject_id": "taco:58",
+          "subject_label": "Unlabeled litter",
+          "mass": 517.0,
+          "reason": "Out of scope for this channel. Unlabeled litter. Carries no material information at all."
+        },
+        {
+          "subject_id": "taco:59",
+          "subject_label": "Cigarette",
+          "mass": 667.0,
+          "reason": "Out of scope for this channel. Cigarette butt, not packaging."
+        },
+        {
+          "subject_id": "taco:9",
+          "subject_label": "Broken glass",
+          "mass": 138.0,
+          "reason": "Out of scope for this channel. Broken glass is not necessarily packaging and is handled as a glass waste stream rather than a packaging item."
+        }
+      ]
+    },
+    "ram": {
+      "channel": "ram",
+      "total_input_mass": 4784.0,
+      "reported_categories": 8,
+      "mass_not_representable": 2180.0,
+      "share_not_representable": 0.4557,
+      "mass_in_undetermined_classes": 459.0,
+      "share_in_undetermined_classes": 0.0959,
+      "unknown_subjects": [],
+      "lines": [
+        {
+          "category": "ram:plastic-flexibles",
+          "label": "plastic - flexibles",
+          "certain": 819.0,
+          "possible_additional": 0.0,
+          "interval": [
+            819.0,
+            819.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:36",
+              "subject_label": "Plastic film",
+              "mass": 451.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:37",
+              "subject_label": "Six pack rings",
+              "mass": 5.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:39",
+              "subject_label": "Other plastic wrapper",
+              "mass": 260.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:40",
+              "subject_label": "Single-use carrier bag",
+              "mass": 61.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:41",
+              "subject_label": "Polypropylene bag",
+              "mass": 3.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:42",
+              "subject_label": "Crisp packet",
+              "mass": 39.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            }
+          ]
+        },
+        {
+          "category": "ram:plastic-rigids",
+          "label": "plastic - rigids",
+          "certain": 780.0,
+          "possible_additional": 7.0,
+          "interval": [
+            780.0,
+            787.0
+          ],
+          "width_as_share_of_total": 0.0015,
+          "provenance": [
+            {
+              "subject_id": "taco:21",
+              "subject_label": "Disposable plastic cup",
+              "mass": 104.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:24",
+              "subject_label": "Other plastic cup",
+              "mass": 2.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:27",
+              "subject_label": "Plastic lid",
+              "mass": 77.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:4",
+              "subject_label": "Other plastic bottle",
+              "mass": 50.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:43",
+              "subject_label": "Spread tub",
+              "mass": 9.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:45",
+              "subject_label": "Disposable food container",
+              "mass": 38.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:47",
+              "subject_label": "Other plastic container",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:5",
+              "subject_label": "Clear plastic bottle",
+              "mass": 285.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:54",
+              "subject_label": "Squeezable tube",
+              "mass": 7.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:plastic-rigids"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:7",
+              "subject_label": "Plastic bottle cap",
+              "mass": 209.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            }
+          ]
+        },
+        {
+          "category": "ram:aluminium",
+          "label": "aluminium",
+          "certain": 167.0,
+          "possible_additional": 336.0,
+          "interval": [
+            167.0,
+            503.0
+          ],
+          "width_as_share_of_total": 0.0702,
+          "provenance": [
+            {
+              "subject_id": "taco:0",
+              "subject_label": "Aluminium foil",
+              "mass": 62.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:11",
+              "subject_label": "Aerosol",
+              "mass": 10.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:steel"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:12",
+              "subject_label": "Drink can",
+              "mass": 229.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:steel"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:2",
+              "subject_label": "Aluminium blister pack",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:28",
+              "subject_label": "Metal lid",
+              "mass": 10.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:steel"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:50",
+              "subject_label": "Pop tab",
+              "mass": 99.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:54",
+              "subject_label": "Squeezable tube",
+              "mass": 7.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:plastic-rigids"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:8",
+              "subject_label": "Metal bottle cap",
+              "mass": 80.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:steel"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            }
+          ]
+        },
+        {
+          "category": "ram:steel",
+          "label": "steel",
+          "certain": 34.0,
+          "possible_additional": 329.0,
+          "interval": [
+            34.0,
+            363.0
+          ],
+          "width_as_share_of_total": 0.0688,
+          "provenance": [
+            {
+              "subject_id": "taco:10",
+              "subject_label": "Food Can",
+              "mass": 34.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:11",
+              "subject_label": "Aerosol",
+              "mass": 10.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:steel"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:12",
+              "subject_label": "Drink can",
+              "mass": 229.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:steel"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:28",
+              "subject_label": "Metal lid",
+              "mass": 10.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:steel"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:8",
+              "subject_label": "Metal bottle cap",
+              "mass": 80.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:aluminium",
+                "ram:steel"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            }
+          ]
+        },
+        {
+          "category": "ram:paper-or-board",
+          "label": "paper or board",
+          "certain": 122.0,
+          "possible_additional": 123.0,
+          "interval": [
+            122.0,
+            245.0
+          ],
+          "width_as_share_of_total": 0.0257,
+          "provenance": [
+            {
+              "subject_id": "taco:13",
+              "subject_label": "Toilet tube",
+              "mass": 5.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:14",
+              "subject_label": "Other carton",
+              "mass": 93.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:fbc-non-liquid-cartons",
+                "ram:paper-or-board"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:15",
+              "subject_label": "Egg carton",
+              "mass": 11.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:17",
+              "subject_label": "Corrugated carton",
+              "mass": 64.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:18",
+              "subject_label": "Meal carton",
+              "mass": 30.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:fbc-non-liquid-cartons",
+                "ram:paper-or-board"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:19",
+              "subject_label": "Pizza box",
+              "mass": 3.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:32",
+              "subject_label": "Wrapping paper",
+              "mass": 12.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:34",
+              "subject_label": "Paper bag",
+              "mass": 27.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            }
+          ]
+        },
+        {
+          "category": "ram:fbc-non-liquid-cartons",
+          "label": "fibre-based composite materials - non-liquid cartons",
+          "certain": 68.0,
+          "possible_additional": 123.0,
+          "interval": [
+            68.0,
+            191.0
+          ],
+          "width_as_share_of_total": 0.0257,
+          "provenance": [
+            {
+              "subject_id": "taco:14",
+              "subject_label": "Other carton",
+              "mass": 93.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:fbc-non-liquid-cartons",
+                "ram:paper-or-board"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:18",
+              "subject_label": "Meal carton",
+              "mass": 30.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "ram:fbc-non-liquid-cartons",
+                "ram:paper-or-board"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:20",
+              "subject_label": "Paper cup",
+              "mass": 67.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:3",
+              "subject_label": "Carded blister pack",
+              "mass": 1.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "ram:glass",
+          "label": "glass",
+          "certain": 110.0,
+          "possible_additional": 0.0,
+          "interval": [
+            110.0,
+            110.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:26",
+              "subject_label": "Glass jar",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:6",
+              "subject_label": "Glass bottle",
+              "mass": 104.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            }
+          ]
+        },
+        {
+          "category": "ram:fbc-liquid-cartons",
+          "label": "fibre-based composite materials - liquid cartons",
+          "certain": 45.0,
+          "possible_additional": 0.0,
+          "interval": [
+            45.0,
+            45.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:16",
+              "subject_label": "Drink carton",
+              "mass": 45.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            }
+          ]
+        }
+      ],
+      "not_representable_detail": [
+        {
+          "subject_id": "taco:1",
+          "subject_label": "Battery",
+          "mass": 2.0,
+          "reason": "Out of scope for this channel. Portable battery. Out of scope for packaging schemes; a separate producer responsibility regime applies."
+        },
+        {
+          "subject_id": "taco:22",
+          "subject_label": "Foam cup",
+          "mass": 13.0,
+          "reason": "Out of scope for this channel. Expanded polystyrene cup. No published RAM plastic format list names foam."
+        },
+        {
+          "subject_id": "taco:23",
+          "subject_label": "Glass cup",
+          "mass": 6.0,
+          "reason": "Out of scope for this channel. Drinkware, not packaging."
+        },
+        {
+          "subject_id": "taco:25",
+          "subject_label": "Food waste",
+          "mass": 8.0,
+          "reason": "Out of scope for this channel. Food waste. Not packaging; a separately collected stream under Simpler Recycling."
+        },
+        {
+          "subject_id": "taco:29",
+          "subject_label": "Other plastic",
+          "mass": 273.0,
+          "reason": "Out of scope for this channel. Unqualified plastic. Rigid versus flexible is undetermined, which is exactly the split pEPR years 2 to 4 and RAM 2027 both require."
+        },
+        {
+          "subject_id": "taco:30",
+          "subject_label": "Magazine paper",
+          "mass": 12.0,
+          "reason": "Out of scope for this channel. Printed matter, not packaging."
+        },
+        {
+          "subject_id": "taco:31",
+          "subject_label": "Tissues",
+          "mass": 42.0,
+          "reason": "Out of scope for this channel. Tissues are neither packaging nor accepted in the dry recyclable stream."
+        },
+        {
+          "subject_id": "taco:33",
+          "subject_label": "Normal paper",
+          "mass": 82.0,
+          "reason": "Out of scope for this channel. Loose paper, not packaging."
+        },
+        {
+          "subject_id": "taco:38",
+          "subject_label": "Garbage bag",
+          "mass": 31.0,
+          "reason": "Out of scope for this channel. A bin liner is not packaging of a product."
+        },
+        {
+          "subject_id": "taco:44",
+          "subject_label": "Tupperware",
+          "mass": 4.0,
+          "reason": "Out of scope for this channel. Reusable food storage, not packaging."
+        },
+        {
+          "subject_id": "taco:46",
+          "subject_label": "Foam food container",
+          "mass": 15.0,
+          "reason": "Out of scope for this channel. Expanded polystyrene food container. Not named in any RAM plastic format list."
+        },
+        {
+          "subject_id": "taco:48",
+          "subject_label": "Plastic glooves",
+          "mass": 4.0,
+          "reason": "Out of scope for this channel. Personal protective item, not packaging."
+        },
+        {
+          "subject_id": "taco:49",
+          "subject_label": "Plastic utensils",
+          "mass": 37.0,
+          "reason": "Out of scope for this channel. Single-use cutlery, not packaging."
+        },
+        {
+          "subject_id": "taco:51",
+          "subject_label": "Rope & strings",
+          "mass": 29.0,
+          "reason": "Out of scope for this channel. Rope, not packaging."
+        },
+        {
+          "subject_id": "taco:52",
+          "subject_label": "Scrap metal",
+          "mass": 20.0,
+          "reason": "Out of scope for this channel. Scrap metal, not packaging, and the metal is unspecified."
+        },
+        {
+          "subject_id": "taco:53",
+          "subject_label": "Shoe",
+          "mass": 7.0,
+          "reason": "Out of scope for this channel. Footwear, not packaging."
+        },
+        {
+          "subject_id": "taco:55",
+          "subject_label": "Plastic straw",
+          "mass": 157.0,
+          "reason": "Out of scope for this channel. Single-use straw, not packaging."
+        },
+        {
+          "subject_id": "taco:56",
+          "subject_label": "Paper straw",
+          "mass": 4.0,
+          "reason": "Out of scope for this channel. Single-use straw, not packaging."
+        },
+        {
+          "subject_id": "taco:57",
+          "subject_label": "Styrofoam piece",
+          "mass": 112.0,
+          "reason": "Out of scope for this channel. Fragment of expanded polystyrene. Origin unknown, so packaging status is not established."
+        },
+        {
+          "subject_id": "taco:58",
+          "subject_label": "Unlabeled litter",
+          "mass": 517.0,
+          "reason": "Out of scope for this channel. Unlabeled litter. Carries no material information at all."
+        },
+        {
+          "subject_id": "taco:59",
+          "subject_label": "Cigarette",
+          "mass": 667.0,
+          "reason": "Out of scope for this channel. Cigarette butt, not packaging."
+        },
+        {
+          "subject_id": "taco:9",
+          "subject_label": "Broken glass",
+          "mass": 138.0,
+          "reason": "Out of scope for this channel. Broken glass is not necessarily packaging and is handled as a glass waste stream rather than a packaging item."
+        }
+      ]
+    },
+    "simpler": {
+      "channel": "simpler",
+      "total_input_mass": 4784.0,
+      "reported_categories": 6,
+      "mass_not_representable": 0.0,
+      "share_not_representable": 0.0,
+      "mass_in_undetermined_classes": 7.0,
+      "share_in_undetermined_classes": 0.0015,
+      "unknown_subjects": [],
+      "lines": [
+        {
+          "category": "simpler:plastic",
+          "label": "Plastic",
+          "certain": 2133.0,
+          "possible_additional": 7.0,
+          "interval": [
+            2133.0,
+            2140.0
+          ],
+          "width_as_share_of_total": 0.0015,
+          "provenance": [
+            {
+              "subject_id": "taco:21",
+              "subject_label": "Disposable plastic cup",
+              "mass": 104.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:22",
+              "subject_label": "Foam cup",
+              "mass": 13.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:24",
+              "subject_label": "Other plastic cup",
+              "mass": 2.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:27",
+              "subject_label": "Plastic lid",
+              "mass": 77.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:29",
+              "subject_label": "Other plastic",
+              "mass": 273.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:36",
+              "subject_label": "Plastic film",
+              "mass": 451.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:37",
+              "subject_label": "Six pack rings",
+              "mass": 5.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:38",
+              "subject_label": "Garbage bag",
+              "mass": 31.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:39",
+              "subject_label": "Other plastic wrapper",
+              "mass": 260.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:4",
+              "subject_label": "Other plastic bottle",
+              "mass": 50.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:40",
+              "subject_label": "Single-use carrier bag",
+              "mass": 61.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:41",
+              "subject_label": "Polypropylene bag",
+              "mass": 3.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:42",
+              "subject_label": "Crisp packet",
+              "mass": 39.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:43",
+              "subject_label": "Spread tub",
+              "mass": 9.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:44",
+              "subject_label": "Tupperware",
+              "mass": 4.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:45",
+              "subject_label": "Disposable food container",
+              "mass": 38.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:46",
+              "subject_label": "Foam food container",
+              "mass": 15.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:47",
+              "subject_label": "Other plastic container",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:48",
+              "subject_label": "Plastic glooves",
+              "mass": 4.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:49",
+              "subject_label": "Plastic utensils",
+              "mass": 37.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:5",
+              "subject_label": "Clear plastic bottle",
+              "mass": 285.0,
+              "determinacy": "determined",
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:54",
+              "subject_label": "Squeezable tube",
+              "mass": 7.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "simpler:metal",
+                "simpler:plastic"
+              ],
+              "justification": "semapv:LexicalMatching",
+              "confidence": "0.95"
+            },
+            {
+              "subject_id": "taco:55",
+              "subject_label": "Plastic straw",
+              "mass": 157.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:7",
+              "subject_label": "Plastic bottle cap",
+              "mass": 209.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "simpler:residual",
+          "label": "Non-recyclable waste (residual)",
+          "certain": 1627.0,
+          "possible_additional": 0.0,
+          "interval": [
+            1627.0,
+            1627.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:1",
+              "subject_label": "Battery",
+              "mass": 2.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:16",
+              "subject_label": "Drink carton",
+              "mass": 45.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:20",
+              "subject_label": "Paper cup",
+              "mass": 67.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:3",
+              "subject_label": "Carded blister pack",
+              "mass": 1.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:31",
+              "subject_label": "Tissues",
+              "mass": 42.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:51",
+              "subject_label": "Rope & strings",
+              "mass": 29.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:53",
+              "subject_label": "Shoe",
+              "mass": 7.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:57",
+              "subject_label": "Styrofoam piece",
+              "mass": 112.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:58",
+              "subject_label": "Unlabeled litter",
+              "mass": 517.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:59",
+              "subject_label": "Cigarette",
+              "mass": 667.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:9",
+              "subject_label": "Broken glass",
+              "mass": 138.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "simpler:metal",
+          "label": "Metal",
+          "certain": 550.0,
+          "possible_additional": 7.0,
+          "interval": [
+            550.0,
+            557.0
+          ],
+          "width_as_share_of_total": 0.0015,
+          "provenance": [
+            {
+              "subject_id": "taco:0",
+              "subject_label": "Aluminium foil",
+              "mass": 62.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:10",
+              "subject_label": "Food Can",
+              "mass": 34.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:11",
+              "subject_label": "Aerosol",
+              "mass": 10.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:12",
+              "subject_label": "Drink can",
+              "mass": 229.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:2",
+              "subject_label": "Aluminium blister pack",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:28",
+              "subject_label": "Metal lid",
+              "mass": 10.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:50",
+              "subject_label": "Pop tab",
+              "mass": 99.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:52",
+              "subject_label": "Scrap metal",
+              "mass": 20.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:54",
+              "subject_label": "Squeezable tube",
+              "mass": 7.0,
+              "determinacy": "undetermined",
+              "candidates": [
+                "simpler:metal",
+                "simpler:plastic"
+              ],
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.50"
+            },
+            {
+              "subject_id": "taco:8",
+              "subject_label": "Metal bottle cap",
+              "mass": 80.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "simpler:paper-and-card",
+          "label": "Paper and card",
+          "certain": 343.0,
+          "possible_additional": 0.0,
+          "interval": [
+            343.0,
+            343.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:13",
+              "subject_label": "Toilet tube",
+              "mass": 5.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:14",
+              "subject_label": "Other carton",
+              "mass": 93.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:15",
+              "subject_label": "Egg carton",
+              "mass": 11.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:17",
+              "subject_label": "Corrugated carton",
+              "mass": 64.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:18",
+              "subject_label": "Meal carton",
+              "mass": 30.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:19",
+              "subject_label": "Pizza box",
+              "mass": 3.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:30",
+              "subject_label": "Magazine paper",
+              "mass": 12.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:32",
+              "subject_label": "Wrapping paper",
+              "mass": 12.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:33",
+              "subject_label": "Normal paper",
+              "mass": 82.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:34",
+              "subject_label": "Paper bag",
+              "mass": 27.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:56",
+              "subject_label": "Paper straw",
+              "mass": 4.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "simpler:glass",
+          "label": "Glass",
+          "certain": 116.0,
+          "possible_additional": 0.0,
+          "interval": [
+            116.0,
+            116.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:23",
+              "subject_label": "Glass cup",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:26",
+              "subject_label": "Glass jar",
+              "mass": 6.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            },
+            {
+              "subject_id": "taco:6",
+              "subject_label": "Glass bottle",
+              "mass": 104.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        },
+        {
+          "category": "simpler:food-waste",
+          "label": "Food waste",
+          "certain": 8.0,
+          "possible_additional": 0.0,
+          "interval": [
+            8.0,
+            8.0
+          ],
+          "width_as_share_of_total": 0.0,
+          "provenance": [
+            {
+              "subject_id": "taco:25",
+              "subject_label": "Food waste",
+              "mass": 8.0,
+              "determinacy": "determined",
+              "justification": "semapv:ManualMappingCuration",
+              "confidence": "0.80"
+            }
+          ]
+        }
+      ],
+      "not_representable_detail": []
+    }
+  }
+}

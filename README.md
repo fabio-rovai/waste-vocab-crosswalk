@@ -121,6 +121,45 @@ fraction of perception-class entropy, under two source distributions: uniform, a
 weighted by TACO annotation counts. Reported figures are an upper bound on retained
 detail, because an underdetermined class is credited with its whole candidate set.
 
+## The reporting engine
+
+`src/report_engine.py` takes a belt composition and emits the four UK returns. Commercial
+waste analytics emit a regulatory return as a point estimate. This engine emits an
+**interval**, because the crosswalk it must pass through is not a function: some perception
+classes do not determine which regulatory category they belong to, so the true figure is
+bounded rather than known.
+
+Run on a composition built from TACO annotation counts (4,784 items across 59 classes):
+
+| channel | reported lines | mass not representable | mass in undetermined classes | widest line |
+|---|---|---|---|---|
+| EWC | 11 | 0.0% | 2.7% | paper and cardboard [122, 245] |
+| pEPR | 8 | **39.3%** | 9.6% | Aluminium **[167, 503]** |
+| RAM 2027 | 8 | **45.6%** | 9.6% | aluminium [167, 503] |
+| Simpler Recycling | 6 | 0.0% | 0.1% | Plastic [2,133, 2,140] |
+
+The pEPR aluminium line spans a factor of three, and pEPR sets a separate base fee per
+metal. The band is driven by five perception classes that cannot be resolved to a metal:
+Aerosol, Drink can, Metal bottle cap, Metal lid, Squeezable tube. Every line carries the
+mapping rows responsible, with their justification and confidence, so a line can be audited
+back to the regulator's own text.
+
+Mass that no category can represent is reported separately instead of being absorbed into
+"other", which is what makes a return look complete when it is not.
+
+```bash
+./.venv/bin/python src/report_engine.py                        # demo composition
+./.venv/bin/python src/report_engine.py --composition mine.json  # {"taco:5": 120.0, ...}
+```
+
+## Interactive explorer
+
+`./.venv/bin/python src/build_explorer.py` regenerates `explorer/index.html`: a single
+self-contained file, no network and no libraries, with the retention chart, the
+answerability matrix, the interval chart and a filterable row per perception class showing
+what all four channels would record. Light and dark themes, hover detail on every mark,
+rendered and visually checked in both modes.
+
 ## Release gate
 
 `src/validate.py` must pass before anything here is published. Two gates:
