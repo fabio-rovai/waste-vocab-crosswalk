@@ -1,5 +1,7 @@
 # What UK waste reporting throws away: a vision-to-regulation crosswalk
 
+[![Sponsor](https://img.shields.io/github/sponsors/fabio-rovai?label=Sponsor&logo=GitHub%20Sponsors&logoColor=EA4AAA&color=EA4AAA)](https://github.com/sponsors/fabio-rovai)
+
 AI waste analytics classify material at the belt in over a hundred categories. Every UK
 channel that consumes composition data accepts between 7 and 47. This repository builds
 the crosswalk, measures the loss, and shows which operational questions become
@@ -236,3 +238,9 @@ and match to four decimal places.
 | Digital waste tracking | [Receipt data definitions](https://defra.github.io/waste-tracking-service/production/receipt-data-definitions/) | OGL v3.0 |
 
 This repository's own vocabularies and mappings are CC BY 4.0.
+
+---
+
+## Sponsor
+
+If this work is useful to you, you can support its continued development through [GitHub Sponsors](https://github.com/sponsors/fabio-rovai).
